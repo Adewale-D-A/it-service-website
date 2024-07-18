@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 body {
-  color: #33333d;
+  color: #000000;
 }
 
 @layer utilities {
