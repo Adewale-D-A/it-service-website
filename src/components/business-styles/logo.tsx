@@ -1,8 +1,9 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Logo() {
   return (
-    <div className=" text-primary-500 flex items-center gap-2">
+    <Link href={"/"} className=" text-primary-500 flex items-center gap-2">
       <Image
         src={"/logo.svg"}
         height={200}
@@ -13,6 +14,6 @@ export default function Logo() {
       <h6 className=" font-bold text-xl">
         mind<span className=" font-normal">walks</span>
       </h6>
-    </div>
+    </Link>
   );
 }

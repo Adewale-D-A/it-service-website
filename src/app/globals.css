@@ -11,3 +11,72 @@ body {
     text-wrap: balance;
   }
 }
+/* changing text effect */
+.text-changer {
+  width: 0;
+  overflow: hidden;
+  text-wrap: nowrap;
+  animation: showtext 20s infinite;
+}
+.text-changer::before {
+  content: "";
+  animation: words 20s infinite;
+  transition: all;
+}
+.text-changer::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 100%;
+  border-left: 2px solid white;
+  right: 0px;
+  transition: all;
+  animation: cursor 0.9s infinite;
+}
+@keyframes cursor {
+  to {
+    border-left: 2px solid #33347e;
+  }
+}
+@keyframes words {
+  0%,
+  25% {
+    content: "mobile apps";
+  }
+  26%,
+  50% {
+    content: "web apps";
+  }
+  51%,
+  75% {
+    content: "reliable apps";
+  }
+  76%,
+  100% {
+    content: "robust products";
+  }
+}
+
+@keyframes showtext {
+  10%,
+  20%,
+  30%,
+  50%,
+  55%,
+  70%,
+  75%,
+  90%,
+  95% {
+    width: 0;
+  }
+  5%,
+  25%,
+  45%,
+  50%,
+  70%,
+  75%,
+  100% {
+    width: 100%;
+  }
+}
+/* mobile apps, web app, reliable app, robust product */

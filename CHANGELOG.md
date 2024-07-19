@@ -1,5 +1,6 @@
 ##### 19.07.2024
 
+> text change transition effect ui development
 > nav menu UI development
 > home page UI development
 

@@ -19,8 +19,8 @@ export default function ParticleAnimation() {
     class Particle {
       constructor(effect, x, y, colour) {
         this.effect = effect;
-        this.x = 0; //Math.random() * this.effect.canvasWidth;
-        this.y = 0; //change this to alter the position of entering animation
+        this.x = x; //Math.random() * this.effect.canvasWidth;
+        this.y = y; //change this to alter the position of entering animation
         this.color = colour;
         this.originX = x;
         this.originY = y;
@@ -70,7 +70,7 @@ export default function ParticleAnimation() {
 
         //particle text
         this.particles = [];
-        this.gap = this.isImage ? 5 : 3;
+        this.gap = this.isImage ? 7 : 3;
         this.mouse = {
           radius: 20000,
           x: 0,
@@ -175,9 +175,10 @@ export default function ParticleAnimation() {
   useEffect(() => {
     handleCanvasGraphics();
   }, [canvasRef]);
+
   return (
-    <main className="w-full h-full">
-      <canvas className="w-full h-full" ref={canvasRef} />
-    </main>
+    <div className="w-full h-full">
+      <canvas className="w-full h-full z-50" ref={canvasRef} id="canvas_id" />
+    </div>
   );
 }

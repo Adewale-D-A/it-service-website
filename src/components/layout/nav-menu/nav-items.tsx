@@ -24,7 +24,7 @@ export default function NavItems() {
         },
         {
           title: "About Us",
-          url: "#",
+          url: "/about-us",
           subMenu: false,
           subMenuContent: [],
         },
@@ -36,7 +36,7 @@ export default function NavItems() {
           >
             <Link
               href={item?.url}
-              className=" group-hover:bg-primary-500 group-hover:cursor-pointer transition-all z-10"
+              className="  group-hover:cursor-pointer transition-all z-10"
             >
               {item?.title}
             </Link>{" "}
@@ -46,7 +46,7 @@ export default function NavItems() {
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 24 24"
                   fill="currentColor"
-                  className="w-5 h-5 group-hover:hidden group-hover:bg-primary-500 transition-all"
+                  className="w-5 h-5 group-hover:hidden  transition-all"
                 >
                   <path
                     fillRule="evenodd"
@@ -58,7 +58,7 @@ export default function NavItems() {
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 24 24"
                   fill="currentColor"
-                  className="w-5 h-5 hidden group-hover:block group-hover:bg-primary-500 transition-all"
+                  className="w-5 h-5 hidden group-hover:block  transition-all"
                 >
                   <path
                     fillRule="evenodd"
