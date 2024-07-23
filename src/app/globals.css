@@ -1,0 +1,373 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  color: #33333d;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+/* changing text effect */
+.text-changer {
+  width: 0;
+  overflow: hidden;
+  text-wrap: nowrap;
+  animation: showtext 20s infinite;
+}
+.text-changer::before {
+  content: "";
+  animation: words 20s infinite;
+  transition: all;
+}
+.text-changer::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 100%;
+  /* border-left: 2px solid white; */
+  right: 0px;
+  transition: all;
+  /* animation: cursor 0.9s infinite; */
+}
+/* @keyframes cursor {
+  to {
+    border-left: 2px solid #33347e;
+  }
+} */
+@keyframes words {
+  0%,
+  25% {
+    content: "mobile apps";
+  }
+  26%,
+  50% {
+    content: "web apps";
+  }
+  51%,
+  75% {
+    content: "reliable apps";
+  }
+  76%,
+  100% {
+    content: "robust products";
+  }
+}
+
+@keyframes showtext {
+  10%,
+  20%,
+  30%,
+  50%,
+  55%,
+  70%,
+  75%,
+  90%,
+  95% {
+    width: 0;
+  }
+  5%,
+  25%,
+  45%,
+  50%,
+  70%,
+  75%,
+  100% {
+    width: 100%;
+  }
+}
+/* mobile apps, web app, reliable app, robust product */
+
+/* infinte scroll animations */
+
+.carousel-primary,
+.carousel-secondary {
+  top: 26%;
+  left: 100%;
+  width: 100%;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+}
+
+.carousel-primary {
+  animation: scroll-horizontal 20s linear infinite;
+}
+
+.carousel-secondary {
+  animation: scroll-horizontal 20s linear infinite;
+  animation-delay: 10s;
+}
+
+@keyframes scroll-horizontal {
+  0% {
+    left: 100%;
+  }
+
+  100% {
+    left: -100%;
+  }
+}
+
+.carousel-primary:hover,
+.carousel-primary:hover ~ .carousel-secondary {
+  -webkit-animation-play-state: paused;
+  -moz-animation-play-state: paused;
+  -o-animation-play-state: paused;
+  animation-play-state: paused;
+}
+
+.carousel-secondary:hover {
+  -webkit-animation-play-state: paused;
+  -moz-animation-play-state: paused;
+  -o-animation-play-state: paused;
+  animation-play-state: paused;
+}
+
+.scroll-container:hover > .carousel-primary:not(:hover) {
+  -webkit-animation-play-state: paused;
+  -moz-animation-play-state: paused;
+  -o-animation-play-state: paused;
+  animation-play-state: paused;
+}
+
+/* full page animation, background shapes movement*/
+
+.loader-ctn {
+  animation: move 6s ease-in-out infinite;
+  transition: all;
+}
+.loader-ctn-2 {
+  animation: movetwo 6s ease-in-out infinite;
+  transition: all;
+}
+
+@keyframes move {
+  0% {
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+  25% {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+  50% {
+    transform: scaleX(0);
+    transform-origin: right;
+    background: #343434;
+  }
+  75% {
+    transform: scaleX(1);
+    transform-origin: right;
+  }
+  100% {
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+}
+
+@keyframes movetwo {
+  0% {
+    transform: scaleX(0);
+    transform-origin: right;
+  }
+  25% {
+    transform: scaleX(1);
+    transform-origin: right;
+  }
+  50% {
+    transform: scaleX(0);
+    transform-origin: left;
+    background: rgb(134, 134, 43);
+  }
+  75% {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+  100% {
+    transform: scaleX(0);
+    transform-origin: right;
+  }
+}
+
+/* mindwalks text glow animation */
+
+.business_name_animate {
+  color: #33347e;
+  text-shadow: 0 0 0.6rem #ffe6ff, 0 0 1.5rem #65adff,
+    -0.2rem 0.1rem 1rem #65adff, 0.2rem 0.1rem 1rem #65adff,
+    0 -0.5rem 2rem #33347e, 0 0.5rem 3rem #33347e;
+  animation: shine 2s forwards, flicker 3s infinite;
+}
+
+@keyframes blink {
+  0%,
+  22%,
+  36%,
+  75% {
+    color: #ffe6ff;
+    text-shadow: 0 0 0.6rem #ffe6ff, 0 0 1.5rem #65adff,
+      -0.2rem 0.1rem 1rem #65adff, 0.2rem 0.1rem 1rem #65adff,
+      0 -0.5rem 2rem #33347e, 0 0.5rem 3rem #33347e;
+  }
+  28%,
+  33% {
+    color: #33347e;
+    text-shadow: none;
+  }
+  82%,
+  97% {
+    color: #33347e;
+    text-shadow: none;
+  }
+}
+
+.flicker {
+  animation: shine 2s forwards, blink 3s 2s infinite;
+}
+
+.fast-flicker {
+  animation: shine 2s forwards, blink 4s 1s infinite;
+}
+
+@keyframes shine {
+  0% {
+    color: #33347e;
+    text-shadow: none;
+  }
+  100% {
+    color: #ffe6ff;
+    text-shadow: 0 0 0.6rem #ffe6ff, 0 0 1.5rem #65adff,
+      -0.2rem 0.1rem 1rem #33347e, 0.2rem 0.1rem 1rem #33347e,
+      0 -0.5rem 2rem #33347e, 0 0.5rem 3rem #33347e;
+  }
+}
+
+@keyframes flicker {
+  from {
+    opacity: 1;
+  }
+
+  4% {
+    opacity: 0.9;
+  }
+
+  6% {
+    opacity: 0.85;
+  }
+
+  8% {
+    opacity: 0.95;
+  }
+
+  10% {
+    opacity: 0.9;
+  }
+
+  11% {
+    opacity: 0.922;
+  }
+
+  12% {
+    opacity: 0.9;
+  }
+
+  14% {
+    opacity: 0.95;
+  }
+
+  16% {
+    opacity: 0.98;
+  }
+
+  17% {
+    opacity: 0.9;
+  }
+
+  19% {
+    opacity: 0.93;
+  }
+
+  20% {
+    opacity: 0.99;
+  }
+
+  24% {
+    opacity: 1;
+  }
+
+  26% {
+    opacity: 0.94;
+  }
+
+  28% {
+    opacity: 0.98;
+  }
+
+  37% {
+    opacity: 0.93;
+  }
+
+  38% {
+    opacity: 0.5;
+  }
+
+  39% {
+    opacity: 0.96;
+  }
+
+  42% {
+    opacity: 1;
+  }
+
+  44% {
+    opacity: 0.97;
+  }
+
+  46% {
+    opacity: 0.94;
+  }
+
+  56% {
+    opacity: 0.9;
+  }
+
+  58% {
+    opacity: 0.9;
+  }
+
+  60% {
+    opacity: 0.99;
+  }
+
+  68% {
+    opacity: 1;
+  }
+
+  70% {
+    opacity: 0.9;
+  }
+
+  72% {
+    opacity: 0.95;
+  }
+
+  93% {
+    opacity: 0.93;
+  }
+
+  95% {
+    opacity: 0.95;
+  }
+
+  97% {
+    opacity: 0.93;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
