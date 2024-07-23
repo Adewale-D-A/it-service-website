@@ -94,12 +94,12 @@ body {
 }
 
 .carousel-primary {
-  animation: scroll-horizontal 20s linear infinite;
+  animation: scroll-horizontal 30s linear infinite;
 }
 
 .carousel-secondary {
-  animation: scroll-horizontal 20s linear infinite;
-  animation-delay: 10s;
+  animation: scroll-horizontal 30s linear infinite;
+  animation-delay: 15s;
 }
 
 @keyframes scroll-horizontal {
