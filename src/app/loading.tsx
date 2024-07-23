@@ -16,8 +16,8 @@ export default function Loading() {
           <span className=" font-normal">walks</span>
         </h6>
       </div>
-      <div className=" absolute w-full h-screen bg-primary-500 loader-ctn"></div>
-      <div className=" absolute w-full h-screen bg-primary-500 loader-ctn-2"></div>
+      <div className=" absolute top-0 left-0 w-full h-screen bg-primary-500 loader-ctn"></div>
+      <div className=" absolute top-0 left-0 w-full h-screen bg-primary-500 loader-ctn-2"></div>
     </div>
   );
 }
