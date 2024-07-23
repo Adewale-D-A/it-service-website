@@ -10,7 +10,8 @@ import PageDelayLoader from "@/components/loader";
 
 export const metadata: Metadata = {
   title: "Home",
-  description: "Putting profitable farming in the smallholder's pocket.",
+  description:
+    "We are dedicated in providing state-of-the-art IT solutions with a focus on innovation, reliability and performance",
 };
 
 export default function Home() {
