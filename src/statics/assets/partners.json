@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "logo": "/oat.svg",
+    "name": "OAT"
+  },
+  {
+    "id": 2,
+    "logo": "/99apartments.svg",
+    "name": "99Apartments"
+  },
+  {
+    "id": 3,
+    "logo": "/my_luxury.svg",
+    "name": "My Luxury"
+  },
+  {
+    "id": 4,
+    "logo": "/premium.svg",
+    "name": "Premium Souvenirs"
+  },
+  {
+    "id": 5,
+    "logo": "/krent.svg",
+    "name": "Krent"
+  },
+  {
+    "id": 6,
+    "logo": "/peterutaka.png",
+    "name": "Peterutaka"
+  },
+  {
+    "id": 7,
+    "logo": "/mercy_anna.svg",
+    "name": "Mercy Anna"
+  },
+  {
+    "id": 8,
+    "logo": "/7thGreen.svg",
+    "name": "7th Green"
+  },
+  {
+    "id": 9,
+    "logo": "/fiatexpress.svg",
+    "name": "Fiat Express"
+  },
+  {
+    "id": 10,
+    "logo": "/jamb.svg",
+    "name": "Jamb"
+  }
+]

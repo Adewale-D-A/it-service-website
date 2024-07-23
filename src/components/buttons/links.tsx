@@ -4,14 +4,20 @@ import { ReactNode } from "react";
 export default function LinkButton({
   url,
   children,
+  variant = 1,
 }: {
   url: string;
   children: ReactNode;
+  variant?: number;
 }) {
   return (
     <Link
       href={url}
-      className="w-fit text-nowrap rounded-full p-4 px-16 text-white font-semibold bg-primary-500 hover:transition-all hover:bg-primary-600"
+      className={`w-fit text-nowrap rounded-full p-4 px-16 ${
+        variant === 1
+          ? "text-white bg-primary-500 hover:bg-primary-600"
+          : "text-primary-500 bg-white hover:border hover:text-white hover:border-white hover:bg-transparent"
+      }  font-semibold   hover:transition-all `}
     >
       {children}
     </Link>
