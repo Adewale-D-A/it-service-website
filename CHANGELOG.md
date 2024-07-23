@@ -1,5 +1,7 @@
 ##### 23.07.2024
 
+> SEO metadata update
+> Hosting url "https://mindwalks-website.vercel.app/"
 > Home page Ui development
 > Full page loader logic trials
 

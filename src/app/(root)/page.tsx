@@ -1,3 +1,4 @@
+import { Metadata } from "next";
 import LinkButton from "@/components/buttons/links";
 import TextChangeEffect from "@/components/transitions-effects/text-change";
 import ParticleAnimation from "@/components/particle-animation";
@@ -6,6 +7,11 @@ import Image from "next/image";
 import InfiniteScroll from "@/components/transitions-effects/image-infinite-scroll";
 import Testimonials from "@/components/reviews";
 import PageDelayLoader from "@/components/loader";
+
+export const metadata: Metadata = {
+  title: "Home",
+  description: "Putting profitable farming in the smallholder's pocket.",
+};
 
 export default function Home() {
   return (
