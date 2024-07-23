@@ -1,5 +1,6 @@
 ##### 23.07.2024
 
+> Particles mouse position adjustemnts (bug fix)
 > SEO metadata update
 > Hosting url "https://mindwalks-website.vercel.app/"
 > Home page Ui development

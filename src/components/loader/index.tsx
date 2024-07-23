@@ -9,7 +9,7 @@ export default function PageDelayLoader({ children }: { children: ReactNode }) {
   //     const {animation_done} = useAppSelector((state) => state.pageAnimation.value);
 
   //countdown states
-  const [seconds, setSeconds] = useState(4);
+  const [seconds, setSeconds] = useState(6);
   const [isCountdownDone, setIsCountdownDone] = useState(false);
   //set countdown timer
   useEffect(() => {

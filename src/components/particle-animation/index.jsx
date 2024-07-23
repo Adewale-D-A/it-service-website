@@ -13,8 +13,12 @@ export default function ParticleAnimation() {
     const ctx = canvas.getContext("2d");
     const base_image = new Image();
     base_image.src = imageString;
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
+    // canvas.width = window.innerWidth;
+    // canvas.height = window.innerHeight;
+    canvas.width = canvas.clientWidth;
+    canvas.height = canvas.clientHeight;
+    const topDeviation = canvas.offsetTop;
+    const leftDeviation = canvas.offsetLeft;
 
     class Particle {
       constructor(effect, x, y, colour) {
@@ -72,12 +76,14 @@ export default function ParticleAnimation() {
         this.particles = [];
         this.gap = this.isImage ? 7 : 3;
         this.mouse = {
-          radius: 20000,
+          radius: 10000, //change what radius the particles are displaced
           x: 0,
           y: 0,
         };
+        //get the current position of the mouse and subtract deviation from coordinate (0,0) position
         window.addEventListener("mousemove", (e) => {
-          (this.mouse.x = e.x), (this.mouse.y = e.y);
+          (this.mouse.x = e.x - leftDeviation),
+            (this.mouse.y = e.y - topDeviation);
         });
       }
       wrapText(text) {
@@ -91,7 +97,7 @@ export default function ParticleAnimation() {
               this.canvasWidth,
               this.canvasHeight
             );
-            this.convetToParticles();
+            this.convertToParticles();
           };
         } else {
           this.context.fillStyle = "blue";
@@ -125,10 +131,10 @@ export default function ParticleAnimation() {
               this.textY + index * this.lineHeight
             );
           });
-          this.convetToParticles();
+          this.convertToParticles();
         }
       }
-      convetToParticles() {
+      convertToParticles() {
         this.particles = [];
         //this function scans the canvas to extract the image data
         const pixels = this.context.getImageData(
@@ -161,7 +167,6 @@ export default function ParticleAnimation() {
     }
 
     const effect = new Effect(ctx, canvas.width, canvas.height, true);
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
     effect.wrapText("MindWalks");
     effect.render();
     function animate() {
@@ -178,7 +183,7 @@ export default function ParticleAnimation() {
 
   return (
     <div className="w-full h-full">
-      <canvas className="w-full h-full z-50" ref={canvasRef} id="canvas_id" />
+      <canvas className="w-full h-full z-10" ref={canvasRef} id="canvas_id" />
     </div>
   );
 }
