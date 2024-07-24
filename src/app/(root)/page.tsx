@@ -209,7 +209,7 @@ export default function Home() {
                 ].map(({ id, logo, name, description, image, background }) => (
                   <div
                     key={id}
-                    className={`w-full ${background} rounded-xl flex flex-col gap-10 text-grey_one-600 font-semibold p-12 px-16`}
+                    className={`w-full ${background} rounded-xl flex flex-col gap-10 text-grey_one-600 font-semibold p-5 md:p-12  md:px-16`}
                   >
                     <div className=" w-full flex flex-col gap-5 items-start">
                       <Image
@@ -217,11 +217,11 @@ export default function Home() {
                         alt={name}
                         height={300}
                         width={300}
-                        className=" h-20 w-auto aspect-square"
+                        className=" h-16 md:h-20 w-auto aspect-square"
                       />
-                      <p className=" px-10">{description}</p>
+                      <p className=" px-5 md:px-10">{description}</p>
                     </div>
-                    <div className=" ml-10">
+                    <div className=" md:ml-10">
                       <Image
                         src={image}
                         alt={name}
@@ -241,16 +241,14 @@ export default function Home() {
         </section>
 
         {/* trusted by our clients */}
-        <section className="w-full bg-white flex justify-center pb-16">
-          <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10 overflow-y-hidden overflow-x-hidden">
-            <div className=" w-full flex flex-col gap-4">
-              <h3 className=" text-2xl md:text-4xl font-semibold text-center">
-                Trusted by Our clients
-              </h3>
-            </div>
-            <div className="w-full flex flex-col items-center gap-5 my-16 ">
-              <InfiniteScroll />
-            </div>
+        <section className="w-full bg-white flex flex-col justify-center items-center pb-16">
+          <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10 overflow-x-hidden">
+            <h3 className=" text-2xl md:text-4xl font-semibold text-center">
+              Trusted by Our clients
+            </h3>
+          </div>
+          <div className="w-full my-16 flex items-center justify-center">
+            <InfiniteScroll />
           </div>
         </section>
 

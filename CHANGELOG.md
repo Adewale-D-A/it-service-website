@@ -1,5 +1,6 @@
 ##### 24.07.2024
 
+> Infinite scroll bug fix and adjustments
 > About us page UI completion
 > About us page UI development
 

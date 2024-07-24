@@ -1,7 +1,9 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
+* {
+  box-sizing: border-box;
+}
 body {
   color: #33333d;
 }
@@ -83,57 +85,99 @@ body {
 
 /* infinte scroll animations */
 
-.carousel-primary,
-.carousel-secondary {
-  top: 26%;
-  left: 100%;
-  width: 100%;
-  overflow: hidden;
-  position: absolute;
-  white-space: nowrap;
+.wrapper {
+  margin-inline: auto;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0),
+    rgba(0, 0, 0, 1) 20%,
+    rgba(0, 0, 0, 1) 80%,
+    rgba(0, 0, 0, 0)
+  );
+  mask-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0),
+    rgba(0, 0, 0, 1) 20%,
+    rgba(0, 0, 0, 1) 80%,
+    rgba(0, 0, 0, 0)
+  );
 }
 
-.carousel-primary {
-  animation: scroll-horizontal 30s linear infinite;
-}
-
-.carousel-secondary {
-  animation: scroll-horizontal 30s linear infinite;
-  animation-delay: 15s;
-}
-
-@keyframes scroll-horizontal {
-  0% {
-    left: 100%;
-  }
-
-  100% {
-    left: -100%;
+@keyframes scrollLeft {
+  to {
+    left: -200px;
   }
 }
 
-.carousel-primary:hover,
-.carousel-primary:hover ~ .carousel-secondary {
-  -webkit-animation-play-state: paused;
-  -moz-animation-play-state: paused;
-  -o-animation-play-state: paused;
-  animation-play-state: paused;
+.item {
+  width: 200px;
+  left: var(--max);
+  animation: scrollLeft 30s linear infinite;
+}
+.item1 {
+  animation-delay: var(--delay);
 }
 
-.carousel-secondary:hover {
-  -webkit-animation-play-state: paused;
-  -moz-animation-play-state: paused;
-  -o-animation-play-state: paused;
-  animation-play-state: paused;
+.item2 {
+  animation-delay: var(--delay);
 }
 
-.scroll-container:hover > .carousel-primary:not(:hover) {
-  -webkit-animation-play-state: paused;
-  -moz-animation-play-state: paused;
-  -o-animation-play-state: paused;
-  animation-play-state: paused;
+.item3 {
+  animation-delay: var(--delay);
 }
 
+.item4 {
+  animation-delay: var(--delay);
+}
+
+.item5 {
+  animation-delay: var(--delay);
+}
+
+.item6 {
+  animation-delay: var(--delay);
+}
+
+.item7 {
+  animation-delay: var(--delay);
+}
+
+.item8 {
+  animation-delay: var(--delay);
+}
+.item9 {
+  animation-delay: var(--delay);
+}
+.item10 {
+  animation-delay: var(--delay);
+}
+.item11 {
+  animation-delay: var(--delay);
+}
+.item12 {
+  animation-delay: var(--delay);
+}
+.item13 {
+  animation-delay: var(--delay);
+}
+.item14 {
+  animation-delay: var(--delay);
+}
+.item15 {
+  animation-delay: var(--delay);
+}
+.item16 {
+  animation-delay: var(--delay);
+}
+.item17 {
+  animation-delay: var(--delay);
+}
+.item18 {
+  animation-delay: var(--delay);
+}
+.item19 {
+  animation-delay: var(--delay);
+}
 /* full page animation, background shapes movement*/
 
 .loader-ctn {
