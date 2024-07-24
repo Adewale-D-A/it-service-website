@@ -1,9 +1,9 @@
 import { Metadata } from "next";
+import Image from "next/image";
 import LinkButton from "@/components/buttons/links";
 import TextChangeEffect from "@/components/transitions-effects/text-change";
 import ParticleAnimation from "@/components/particle-animation";
 import ProductCategory from "@/components/cards/product-categories";
-import Image from "next/image";
 import InfiniteScroll from "@/components/transitions-effects/image-infinite-scroll";
 import Testimonials from "@/components/reviews";
 import PageDelayLoader from "@/components/loader";

@@ -1,8 +1,11 @@
 // import Loading from "../../loading";
 
-import LinkButton from "@/components/buttons/links";
 import { Metadata } from "next";
 import Image from "next/image";
+import LinkButton from "@/components/buttons/links";
+import partners from "@/statics/assets/partners.json";
+import leadership from "@/statics/assets/team.json";
+import Team from "@/components/cards/team";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -145,6 +148,83 @@ export default function AboutUs() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* our clients are backed*/}
+      <section className="w-full bg-white flex justify-center">
+        <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16">
+          <div className=" w-full max-w-screen-md flex flex-col gap-4">
+            <h3 className=" text-2xl md:text-4xl font-semibold">
+              Our clients are backed by the best
+            </h3>
+            <p className=" text-grey_one-500">
+              Our commitment to excellence ensures that every client receives
+              top-tier service, tailored specifically to their needs. Whether
+              it's robust IT infrastructure, cutting-edge cybersecurity
+              measures, or customized software development, we stand by our
+              clients every step of the way. Partner with us and experience the
+              confidence of being supported by a team dedicated to your success.
+            </p>
+          </div>
+          <div className="w-full grid grid-cols-2 md:grid-cols-5 items-center gap-8">
+            {partners.map(({ id, logo, name }) => (
+              <div
+                key={id}
+                className={`w-full shadow-md border p-3 rounded-lg  hover:scale-150 transition-all cursor-pointer`}
+              >
+                <Image
+                  src={logo}
+                  alt={name}
+                  height={300}
+                  width={300}
+                  className=" w-full h-24  object-contain"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* our leadership & experience*/}
+      <section className="w-full bg-white flex justify-center">
+        <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16">
+          <div className=" w-full max-w-screen-md flex flex-col gap-4">
+            <h3 className=" text-2xl md:text-4xl font-semibold">
+              Our leadership & experience
+            </h3>
+          </div>
+          <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 my-10">
+            {leadership.map(
+              ({ id, image, name, position, linkedin, twitter }) => (
+                <div key={id}>
+                  <Team
+                    id={id}
+                    image={image}
+                    position={position}
+                    name={name}
+                    linkedin={linkedin}
+                    twitter={twitter}
+                    email=""
+                  />
+                </div>
+              )
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* join us*/}
+      <section className="w-full bg-white flex justify-center">
+        <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16 mb-24">
+          <div className=" w-full max-w-screen-md flex flex-col gap-4">
+            <h3 className=" text-3xl md:text-5xl font-bold text-primary-500">
+              <span className=" font-normal">Join our Mind-blowing team,</span>
+              <br />
+              building digitally-native products for software startups
+            </h3>
+          </div>
+          <LinkButton url="#">We're hiring</LinkButton>
         </div>
       </section>
     </div>
