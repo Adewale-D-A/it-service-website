@@ -59,7 +59,7 @@ export default function AboutUs() {
                 technology solutions that drive growth, efficiency, and success.
                 We are dedicated to fostering a culture of creativity and
                 collaboration, providing tailored services that support our
-                clients' journey from ideation to market leadership. By
+                clients&apos; journey from ideation to market leadership. By
                 delivering reliable, scalable, and cost-effective IT solutions,
                 we aim to be the strategic partner startups trust to navigate
                 challenges, seize opportunities, and achieve sustainable growth
@@ -82,10 +82,10 @@ export default function AboutUs() {
                 Our story began with a vision to revolutionize the way software
                 startups thrive in a competitive landscape. Founded by
                 passionate technologists, we set out to bridge the gap between
-                innovation and execution. From our humble beginnings, we've
+                innovation and execution. From our humble beginnings, we&apos;ve
                 grown into a trusted partner for startups worldwide, leveraging
                 cutting-edge technology to solve complex challenges. Fueled by a
-                commitment to excellence and client success, we've forged
+                commitment to excellence and client success, we&apos;ve forged
                 lasting relationships and empowered countless startups to turn
                 their ideas into reality.
               </p>
@@ -93,12 +93,12 @@ export default function AboutUs() {
                 Today, we continue to innovate, evolve, and shape the future of
                 technology, one partnership at a time. Our journey started with
                 a shared belief: that every software startup has the potential
-                to make a transformative impact. From day one, we've been driven
-                by a passion for innovation and a commitment to empowering
-                entrepreneurs.{" "}
+                to make a transformative impact. From day one, we&apos;ve been
+                driven by a passion for innovation and a commitment to
+                empowering entrepreneurs.{" "}
               </p>
               <p>
-                Through dedication and expertise, we've grown alongside our
+                Through dedication and expertise, we&apos;ve grown alongside our
                 clients, overcoming obstacles and celebrating milestones
                 together. Our story is defined by collaboration, resilience, and
                 a relentless pursuit of excellence. As we continue to evolve,
@@ -161,7 +161,7 @@ export default function AboutUs() {
             <p className=" text-grey_one-500">
               Our commitment to excellence ensures that every client receives
               top-tier service, tailored specifically to their needs. Whether
-              it's robust IT infrastructure, cutting-edge cybersecurity
+              it&apos;s robust IT infrastructure, cutting-edge cybersecurity
               measures, or customized software development, we stand by our
               clients every step of the way. Partner with us and experience the
               confidence of being supported by a team dedicated to your success.
@@ -224,7 +224,7 @@ export default function AboutUs() {
               building digitally-native products for software startups
             </h3>
           </div>
-          <LinkButton url="#">We're hiring</LinkButton>
+          <LinkButton url="#">We&apos;re hiring</LinkButton>
         </div>
       </section>
     </div>
