@@ -1,3 +1,8 @@
+##### 24.07.2024
+
+> About us page UI completion
+> About us page UI development
+
 ##### 23.07.2024
 
 > Particles mouse position adjustemnts (bug fix)

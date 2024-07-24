@@ -48,5 +48,50 @@
     "id": 10,
     "logo": "/jamb.svg",
     "name": "Jamb"
+  },
+  {
+    "id": 11,
+    "logo": "/trailblazer.png",
+    "name": "Trailblazer"
+  },
+  {
+    "id": 12,
+    "logo": "/socialiga.svg",
+    "name": "Socialiga"
+  },
+  {
+    "id": 13,
+    "logo": "/get-shisha-lounge.svg",
+    "name": "Get Shisha Lounge"
+  },
+  {
+    "id": 14,
+    "logo": "/uba.svg",
+    "name": "UBA"
+  },
+  {
+    "id": 15,
+    "logo": "/mia.svg",
+    "name": "MIA"
+  },
+  {
+    "id": 16,
+    "logo": "/trybz.svg",
+    "name": "Trybz"
+  },
+  {
+    "id": 17,
+    "logo": "/fireside_2.png",
+    "name": "Fireside"
+  },
+  {
+    "id": 18,
+    "logo": "/7thCare.svg",
+    "name": "7thCare"
+  },
+  {
+    "id": 19,
+    "logo": "/99keys.svg",
+    "name": "99Keys"
   }
 ]
