@@ -199,7 +199,7 @@ body {
   50% {
     transform: scaleX(1);
     transform-origin: right;
-    background: #343434;
+    background-color: #f4d048;
   }
   100% {
     transform: scaleX(0);
@@ -215,7 +215,7 @@ body {
   50% {
     transform: scaleX(1);
     transform-origin: left;
-    background: rgb(134, 134, 43);
+    background-color: #33347e;
   }
   100% {
     transform: scaleX(0);
