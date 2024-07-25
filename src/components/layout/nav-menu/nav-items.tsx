@@ -12,7 +12,7 @@ export default function NavItems() {
         },
         {
           title: "Case Study",
-          url: "#",
+          url: "/case-study",
           subMenu: false,
           subMenuContent: [],
         },
