@@ -1,3 +1,7 @@
+##### 25.07.2024
+
+> Case study page development
+
 ##### 24.07.2024
 
 > Infinite scroll bug fix and adjustments

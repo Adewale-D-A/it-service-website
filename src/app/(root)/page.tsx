@@ -183,7 +183,7 @@ export default function Home() {
                       />
                       <p>{description}</p>
                     </div>
-                    <div className=" ml-10">
+                    <div className=" ml-10 rounded-t-lg overflow-hidden">
                       <Image
                         src={image}
                         alt={name}
@@ -221,7 +221,7 @@ export default function Home() {
                       />
                       <p className=" px-5 md:px-10">{description}</p>
                     </div>
-                    <div className=" md:ml-10">
+                    <div className=" md:ml-10 rounded-xl overflow-hidden">
                       <Image
                         src={image}
                         alt={name}
@@ -267,12 +267,10 @@ export default function Home() {
               </p>
             </div>
             <div className="w-full flex flex-col items-center gap-5 my-16">
-              <div className="w-full grid grid-cols-2 md:grid-cols-4 gap-10">
+              <div className="w-full grid grid-cols-1 md:grid-cols-4 gap-10">
                 {[
                   {
                     id: 1,
-                    logo: "/7thCare.svg",
-                    name: "7thCare",
                     icon: (
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -295,8 +293,6 @@ export default function Home() {
                   },
                   {
                     id: 2,
-                    logo: "/99keys.svg",
-                    name: "Execute, iterate",
                     icon: (
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -319,8 +315,6 @@ export default function Home() {
                   },
                   {
                     id: 3,
-                    logo: "/99keys.svg",
-                    name: "Plan Strategy",
                     icon: (
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -342,7 +336,6 @@ export default function Home() {
                   },
                   {
                     id: 4,
-                    logo: "/99keys.svg",
                     icon: (
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -359,12 +352,11 @@ export default function Home() {
                         />
                       </svg>
                     ),
-                    name: "Research, Ideate",
                     title: "Research, Ideate",
                     description:
                       "Figma ipsum component variant main layer. Horizontal project boolean layer bullet. Thumbnail rectangle component plugin star figjam flows image frame. ",
                   },
-                ].map(({ id, logo, title, icon, name, description }) => (
+                ].map(({ id, title, icon, description }) => (
                   <div
                     key={id}
                     className={`w-full text-primary-500 rounded-lg flex flex-col items-start gap-5 p-4 bg-white border border-grey_one-500`}

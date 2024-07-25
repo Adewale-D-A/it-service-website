@@ -20,8 +20,15 @@ const config: Config = {
           "linear-gradient(359.61deg, #E6E6EF -16.27%, #E9EBF8 54.16%, rgba(0, 124, 215, 0.24) 96.88%)",
         "custom-fireside-gradient":
           "linear-gradient(359.61deg, #E6E6EF -16.27%, #E9EBF8 54.16%, #D6CFCF 96.88%)",
+        "custom-premium-gradient":
+          "linear-gradient(360deg, #E6E6EF 0%, #EDEDEE 42%, #D4CCCC 100%)",
+        "custom-trybz-gradient":
+          "linear-gradient(359.51deg, rgba(230, 239, 233, 0.54) -31.2%, #E9EBF8 23.6%, rgba(215, 93, 0, 0.24) 96.82%)",
+        "custom-fiat-gradient":
+          "linear-gradient(360deg, #E6E6EF 0%, #EDEDEE 42%, #D4CCCC 100%)",
+        "custom-morgen-gradient":
+          "linear-gradient(359.61deg, #E6E6EF -16.27%, #E9EBF8 54.16%, rgba(101, 176, 232, 0.54) 96.88%)",
       },
-
       colors: {
         primary: {
           500: "#33347E",
