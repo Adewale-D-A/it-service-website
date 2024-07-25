@@ -1,14 +1,5 @@
 [
   {
-    "id": "1",
-    "name": "Ola Ojuko",
-    "position": "CEO",
-    "email": "",
-    "linkedin": "",
-    "twitter": "",
-    "image": "/ola.png"
-  },
-  {
     "id": "6",
     "name": "Folaranmi Faridat",
     "position": "Human Resources",
@@ -34,6 +25,15 @@
     "linkedin": "",
     "twitter": "",
     "image": "/adewale.png"
+  },
+  {
+    "id": "1",
+    "name": "Ola Ojuko",
+    "position": "Founder & CTO",
+    "email": "",
+    "linkedin": "",
+    "twitter": "",
+    "image": "/ola.png"
   },
   {
     "id": "4",
