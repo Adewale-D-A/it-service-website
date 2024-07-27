@@ -1,3 +1,8 @@
+##### 27.07.2024
+
+> Contact-us page UI development
+> Internship page UI development (in progress)
+
 ##### 25.07.2024
 
 > Case study page development

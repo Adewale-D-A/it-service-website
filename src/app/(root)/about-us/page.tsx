@@ -224,7 +224,7 @@ export default function AboutUs() {
               building digitally-native products for software startups
             </h3>
           </div>
-          <LinkButton url="#">We&apos;re hiring</LinkButton>
+          <LinkButton url="/contact-us">We&apos;re hiring</LinkButton>
         </div>
       </section>
     </div>
