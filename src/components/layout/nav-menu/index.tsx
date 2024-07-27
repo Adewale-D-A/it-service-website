@@ -12,7 +12,7 @@ export default function NavMenu() {
         <div className=" hidden justify-end md:flex">
           <div className="w-full flex items-center justify-between gap-14">
             <NavItems />
-            <LinkButton url="#">Let&apos;s talk</LinkButton>
+            <LinkButton url="/contact-us">Let&apos;s talk</LinkButton>
           </div>
         </div>
 

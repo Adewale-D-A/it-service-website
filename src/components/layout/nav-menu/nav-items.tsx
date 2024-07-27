@@ -18,7 +18,7 @@ export default function NavItems() {
         },
         {
           title: "Internship",
-          url: "#",
+          url: "/internship",
           subMenu: false,
           subMenuContent: [],
         },

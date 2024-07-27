@@ -7,7 +7,7 @@ export default function FooterMenu() {
     <footer className=" bg-primary-500 text-white w-full flex flex-col items-center justify-center bg-[url('/bg_logo_footer.svg')] bg-contain bg-right-top bg-no-repeat ">
       <div className="w-full flex flex-col gap-10 max-w-screen-xl px-5 md:px-10 py-10 my-16">
         <h2 className=" text-6xl">Let&apos;s Build Today</h2>
-        <LinkButton url="#" variant={2}>
+        <LinkButton url="/contact-us" variant={2}>
           Let&apos;s talk
         </LinkButton>
         <div className="w-full flex flex-col md:flex-row justify-end md:justify-between items-center gap-5 ">
@@ -15,12 +15,12 @@ export default function FooterMenu() {
             {[
               {
                 id: 1,
-                url: "#",
+                url: "/about-us",
                 title: "Our Services",
               },
               {
                 id: 2,
-                url: "#",
+                url: "/about-us",
                 title: "Who we are",
               },
               {
@@ -30,7 +30,7 @@ export default function FooterMenu() {
               },
               {
                 id: 4,
-                url: "#",
+                url: "/contact-us",
                 title: "Support",
               },
               {

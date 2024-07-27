@@ -13,7 +13,7 @@ export default function InfiniteScroll() {
               "--delay": `calc(30s / ${partners?.length} * (${
                 partners?.length
               } - ${index + 1}) * -1)`,
-              "--max": `max(calc(200px * ${partners?.length}), 100%)`,
+              "--max": `max(calc(100px * ${partners?.length}), 100%)`,
             } as any
           }
         >
