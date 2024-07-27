@@ -47,7 +47,7 @@ export default function Home() {
           <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10 my-16">
             <div className=" w-full max-w-screen-md flex flex-col gap-4">
               <h3 className=" text-2xl md:text-4xl font-semibold">
-                We build and develop
+                We nurture talents, from entry to senior level
               </h3>
               <p className=" text-grey_one-500">
                 We craft and engineer pioneering IT solutions that cater to your

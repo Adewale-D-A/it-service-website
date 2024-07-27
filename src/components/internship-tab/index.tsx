@@ -62,23 +62,23 @@ export default function IntershipTab() {
       {/* tab contents */}
       <div className="w-full">
         {tab === 1 ? (
-          <div className=" w-full">
+          <div className=" w-full my-20">
             <ProductDesignTab />
           </div>
         ) : tab === 2 ? (
-          <div className=" w-full">
+          <div className=" w-full my-20">
             <ProductManagementTab />
           </div>
         ) : tab === 3 ? (
-          <div className=" w-full">
+          <div className=" w-full my-20">
             <SoftwareEngineeringTab />
           </div>
         ) : tab === 4 ? (
-          <div className=" w-full">
+          <div className=" w-full my-20">
             <CloudComputingTab />
           </div>
         ) : (
-          <div className=" w-full">
+          <div className=" w-full my-20">
             <STAiTab />
           </div>
         )}
