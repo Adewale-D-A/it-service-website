@@ -10,10 +10,10 @@ export default function CloudComputingTab() {
         <p className=" text-grey_one-500">
           At Mindwalks we are dedicated to helping employees grow
           professionally, providing a clear progression from entry-level to
-          senior roles."
+          senior roles.
         </p>
         <p className=" text-grey_one-500">
-          We invest in our team members' future, offering opportunities for
+          We invest in our team members&apos; future, offering opportunities for
           advancement from entry-level to senior leadership positions{" "}
         </p>
       </div>

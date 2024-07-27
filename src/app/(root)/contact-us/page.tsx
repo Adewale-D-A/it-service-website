@@ -20,13 +20,13 @@ export default function ContactUs() {
           </h2>
           <p>
             Contacting our team is your gateway to expert guidance and support
-            in navigating today&apos;s technological landscape. Whether you're
-            seeking advice on IT strategy, exploring custom software solutions,
-            or needing immediate technical assistance, our team is here to help.
-            We pride ourselves on responsiveness and dedication to understanding
-            your unique business needs. Reach out to us today to start a
-            conversation about how we can collaborate to achieve your goals and
-            drive your business forward.
+            in navigating today&apos;s technological landscape. Whether
+            you&apos;re seeking advice on IT strategy, exploring custom software
+            solutions, or needing immediate technical assistance, our team is
+            here to help. We pride ourselves on responsiveness and dedication to
+            understanding your unique business needs. Reach out to us today to
+            start a conversation about how we can collaborate to achieve your
+            goals and drive your business forward.
           </p>
           <InfiniteScroll />
         </div>

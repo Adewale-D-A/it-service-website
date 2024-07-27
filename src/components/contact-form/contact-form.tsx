@@ -174,7 +174,7 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
             isSubmitting={isSubmitting}
             isDisabled={false}
           >
-            Let's talk
+            Let&apos;s talk
           </LoadingButton>
           <div className=" font-semibold">
             <span>By submitting this form, you agree to Mindwalks </span>
