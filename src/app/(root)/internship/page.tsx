@@ -1,7 +1,14 @@
+import Image from "next/image";
+import { Metadata } from "next";
 import LinkButton from "@/components/buttons/links";
 import IntershipTab from "@/components/internship-tab";
 import Testimonials from "@/components/reviews";
-import Image from "next/image";
+
+export const metadata: Metadata = {
+  title: "Internship",
+  description:
+    "We identify, train and empower African's next generational talent",
+};
 
 export default function Internship() {
   return (

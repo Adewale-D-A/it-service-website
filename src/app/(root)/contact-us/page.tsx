@@ -1,10 +1,12 @@
+import { Metadata } from "next";
 import ContactForm from "@/components/contact-form/contact-form";
 import Testimonials from "@/components/reviews";
 import InfiniteScroll from "@/components/transitions-effects/image-infinite-scroll";
-import { Metadata } from "next";
+
 export const metadata: Metadata = {
-  title: "About Us",
-  description: "Built for software statrtups",
+  title: "Contact Us",
+  description:
+    " Contacting our team is your gateway to expert guidance and support in navigating today&apos;s technological landscape.",
 };
 
 export default function ContactUs() {
