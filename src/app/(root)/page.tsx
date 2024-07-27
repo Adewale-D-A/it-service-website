@@ -35,7 +35,7 @@ export default function Home() {
               your vision into reality, ensuring precision and superior outcomes
               every step of the way.
             </p>
-            <LinkButton url="#">Let&apos;s talk</LinkButton>
+            <LinkButton url="/contact-us">Let&apos;s talk</LinkButton>
           </div>
           <div className="hidden md:block">
             <ParticleAnimation />
@@ -125,7 +125,7 @@ export default function Home() {
                   <p className=" text-grey_one-500">
                     We have built companies products over the years
                   </p>
-                  <LinkButton url="#">Let&apos;s talk</LinkButton>
+                  <LinkButton url="/contact-us">Let&apos;s talk</LinkButton>
                 </div>
               </div>
             </div>
@@ -234,7 +234,7 @@ export default function Home() {
                 ))}
               </div>
               <div className=" w-full flex justify-center my-10">
-                <LinkButton url="#">View more case study</LinkButton>
+                <LinkButton url="/contact-us">View more case study</LinkButton>
               </div>
             </div>
           </div>
