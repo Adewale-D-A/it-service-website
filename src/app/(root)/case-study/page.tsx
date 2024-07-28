@@ -15,7 +15,7 @@ export default function AboutUs() {
       <section className="w-full grid grid-cols-1  gap-10 max-w-screen-xl px-5 md:px-10 my-16 py-10">
         <div className=" flex flex-col items-center gap-10">
           <div className="flex flex-col items-center gap-10 max-w-screen-sm text-center">
-            <div className="text-3xl md:text-4xl lg:text-6xl font-bold text-center">
+            <div className="text-4xl md:text-5xl font-bold text-center">
               <h2 className=" leading-tight">
                 Products we&apos;ve built and still building
               </h2>
@@ -130,8 +130,8 @@ export default function AboutUs() {
               {[
                 {
                   id: 1,
-                  logo: "/fireside.svg",
-                  name: "fireside",
+                  logo: "/mia.svg",
+                  name: "MIA",
                   description:
                     "MIA is aimed to create a supportive environment where users can gain valuable insights, develop their skills and achieve their career objectives through guided mentorship. MIA is ready to elevate learning experiences and educational outcomes through scalable, interactive, and engaging platforms. They support personalized learning journeys and student engagement, streamlining mentorship programs and fostering collaboration",
                   image: "/MentorsWeb.png",
@@ -143,7 +143,7 @@ export default function AboutUs() {
                   className={`w-full rounded-xl flex flex-col gap-10 `}
                 >
                   <div
-                    className={`w-full ${background} rounded-xl flex flex-col gap-10 text-grey_one-600 p-5 md:p-12  md:px-16`}
+                    className={`w-full ${background} rounded-xl flex flex-col gap-10 text-grey_one-600 px-5 md:p-12  md:px-16`}
                   >
                     <div className=" w-full flex flex-col gap-5 items-start">
                       <Image
@@ -163,8 +163,8 @@ export default function AboutUs() {
                         className="w-full h-auto"
                       />
                     </div>
-                    <p className=" px-5 md:px-10">{description}</p>
                   </div>
+                  <p className=" font-normal px-5">{description}</p>
                 </div>
               ))}
             </div>

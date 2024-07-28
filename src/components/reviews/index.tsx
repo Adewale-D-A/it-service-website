@@ -41,7 +41,7 @@ const Testimonials = () => {
               return (
                 <div
                   key={id}
-                  className={`w-full flex-1 flex gap-2 rounded-lg justify-center flex-col px-10 bg-white`}
+                  className={`w-full flex-1 flex gap-2 rounded-lg justify-center flex-col px-5 md:px-10 bg-white`}
                 >
                   <div className=" flex items-center gap-4 ">
                     <Image
@@ -63,7 +63,7 @@ const Testimonials = () => {
               );
             })}
         </div>{" "}
-        <div className=" flex gap-5 justify-center items-center my-16">
+        <div className=" flex gap-5 justify-center items-center mt-5 md:mt-10">
           {Array.from({ length: reviews.length }, (_, index) => {
             return (
               <button

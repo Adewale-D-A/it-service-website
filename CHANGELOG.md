@@ -1,3 +1,8 @@
+##### 28.07.2024
+
+> Mobile responsiveness (in progress)
+> Internship page tab section UI development (completed)
+
 ##### 27.07.2024
 
 > Internship page tab section UI development (in progress)
