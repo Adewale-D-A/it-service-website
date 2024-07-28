@@ -1,5 +1,7 @@
 ##### 28.07.2024
 
+> Naviagtion menu (in progress) - both desktop and mobile
+> Mobile responsiveness (completed)
 > Mobile responsiveness (in progress)
 > Internship page tab section UI development (completed)
 

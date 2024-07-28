@@ -1,45 +1,21 @@
 import Link from "next/link";
 
+import navList from "@/statics/assets/nav-items.json";
 export default function NavItems() {
   return (
-    <div className="flex gap-14">
-      {[
-        {
-          title: "What we do",
-          url: "#",
-          subMenu: false,
-          subMenuContent: [],
-        },
-        {
-          title: "Case Study",
-          url: "/case-study",
-          subMenu: false,
-          subMenuContent: [],
-        },
-        {
-          title: "Internship",
-          url: "/internship",
-          subMenu: false,
-          subMenuContent: [],
-        },
-        {
-          title: "About Us",
-          url: "/about-us",
-          subMenu: false,
-          subMenuContent: [],
-        },
-      ].map((item) => {
+    <div className="flex gap-6 lg:gap-14 w-full">
+      {navList.map((item) => {
         return (
           <div
             key={item?.title}
-            className={` flex items-center gap-2 group cursor-pointer relative`}
+            className={`flex items-center gap-2 group cursor-pointer w-full relative text-nowrap`}
           >
             <Link
               href={item?.url}
               className="  group-hover:cursor-pointer transition-all z-10"
             >
               {item?.title}
-            </Link>{" "}
+            </Link>
             {item?.subMenu && (
               <div>
                 <svg
@@ -66,6 +42,40 @@ export default function NavItems() {
                     clipRule="evenodd"
                   />
                 </svg>
+              </div>
+            )}
+
+            {item?.subMenu && (
+              <div className=" absolute top-0 left-0 z-20 hidden group-hover:flex w-full ">
+                <div className="mt-16 flex justify-center p-3 rounded-lg w-full shadow-md backgrop-bg-filter h-lvh">
+                  <div className=" flex flex-col gap-4 w-full px-3 max-w-screen-xl">
+                    {item?.subMenuContent.map(
+                      ({
+                        id,
+                        name,
+                        url,
+                      }: {
+                        id: string;
+                        name: string;
+                        url: string;
+                      }) => {
+                        return (
+                          <div
+                            key={id}
+                            className=" group/category grid grid-cols-2"
+                          >
+                            <Link
+                              href={url}
+                              className=" w-full h-fit hover:border-green-500 hover:text-green-500 border-b transition-all font-semibold "
+                            >
+                              {name}
+                            </Link>
+                          </div>
+                        );
+                      }
+                    )}
+                  </div>
+                </div>
               </div>
             )}
           </div>
