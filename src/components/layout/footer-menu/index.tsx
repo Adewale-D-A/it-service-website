@@ -4,13 +4,15 @@ import Link from "next/link";
 
 export default function FooterMenu() {
   return (
-    <footer className=" bg-primary-500 text-white w-full flex flex-col items-center justify-center bg-[url('/bg_logo_footer.svg')] bg-contain bg-right-top bg-no-repeat ">
-      <div className="w-full flex flex-col gap-10 max-w-screen-xl px-5 md:px-10 py-10 my-16">
-        <h2 className=" text-6xl">Let&apos;s Build Today</h2>
+    <footer className=" bg-primary-500 text-white w-full flex flex-col items-center justify-center md:bg-[url('/bg_logo_footer.svg')] bg-contain bg-right-top bg-no-repeat ">
+      <div className="w-full flex flex-col justify-center md:justify-normal items-center md:items-start gap-10 max-w-screen-xl px-5 md:px-10 py-10 my-16">
+        <h2 className=" text-4xl md:text-6xl text-center md:text-left">
+          Let&apos;s Build Today
+        </h2>
         <LinkButton url="/contact-us" variant={2}>
           Let&apos;s talk
         </LinkButton>
-        <div className="w-full flex flex-col md:flex-row justify-end md:justify-between items-center gap-5 ">
+        <div className="w-full flex flex-col md:flex-row justify-end md:justify-between items-center md:gap-5 gap-16 mt-10 md:mt-0">
           <div className="w-full grid grid-cols-3 md:flex items-center gap-5">
             {[
               {
@@ -44,6 +46,13 @@ export default function FooterMenu() {
               </Link>
             ))}
           </div>
+          <Image
+            src={"/logo.svg"}
+            alt="Mindwalks"
+            height={300}
+            width={200}
+            className=" w-32 block md:hidden h-auto"
+          />
           <div className=" flex justify-end md:items-center gap-4">
             {[
               {
@@ -107,7 +116,7 @@ export default function FooterMenu() {
         </div>
       </div>
       <div className="w-full border-t border-white/20 flex flex-col items-center justify-center">
-        <div className="w-full max-w-screen-xl py-10 flex items-center gap-4 ">
+        <div className="w-full max-w-screen-xl py-10 flex items-center justify-center md:justify-normal gap-4 ">
           <Image
             src={"/logo.svg"}
             alt="Mindwalks"

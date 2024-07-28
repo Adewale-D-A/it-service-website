@@ -33,8 +33,8 @@ export default function ProductCategory({
         <p className=" text-grey_one-500 text-sm">{description}</p>
 
         {is_blog && (
-          <div className=" flex gap-4 items-center my-10 mt-16">
-            <span className=" p-3 px-5 rounded-full bg-grey_one-500/30">
+          <div className=" flex gap-4 items-center my-10 md:mt-16">
+            <span className=" p-3 px-5 rounded-full bg-grey_one-500/10">
               {blog_category}
             </span>
             <span>{blog_read_time} min read</span>

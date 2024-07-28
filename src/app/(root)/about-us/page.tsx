@@ -17,10 +17,10 @@ export default function AboutUs() {
     <div className="w-full flex flex-col items-center justify-center">
       <section className="w-full grid grid-cols-1  md:grid-cols-2 gap-10 max-w-screen-xl px-5 md:px-10 my-16 py-10">
         <div className=" flex flex-col gap-10">
-          <div className="text-3xl md:text-4xl lg:text-6xl font-bold  leading-tight">
+          <div className="text-4xl md:text-5xl font-bold  leading-tight">
             <h2>
               Built for software <br />
-              statrtups
+              startups
             </h2>
           </div>
           <p>
@@ -50,10 +50,10 @@ export default function AboutUs() {
               <h5 className=" font-semibold">OUR MISSION</h5>
               <h2 className=" text-3xl md:text-4xl text-primary-500 font-semibold">
                 Built for software <br />
-                statrtups
+                startups
               </h2>
             </div>
-            <div className=" flex-1 md:flex-[0.6] mt-52">
+            <div className=" flex-1 md:flex-[0.6] mt-24 md:mt-52">
               <p>
                 Our mission is to empower software startups with innovative
                 technology solutions that drive growth, efficiency, and success.
@@ -72,12 +72,12 @@ export default function AboutUs() {
 
       {/* our story  */}
       <section className="w-full bg-white flex justify-center">
-        <div className="w-full flex flex-col md:flex-row gap-10  max-w-screen-xl px-5 md:px-10 py-10 my-28">
-          <div className="w-full flex flex-col gap-16 pr-16 md:pr-24">
+        <div className="w-full flex flex-col md:flex-row gap-32 md:gap-10  max-w-screen-xl px-5 md:px-10 py-10 my-28">
+          <div className="w-full flex flex-col gap-16 md:pr-24">
             <div className="w-full flex flex-col gap-3">
-              <h3 className=" text-2xl md:text-4xl font-semibold">Our Story</h3>
+              <h3 className=" text-4xl md:text-5xl font-semibold">Our Story</h3>
             </div>
-            <div className="w-full border-l-4 border-gray-300 pl-12 flex flex-col gap-16">
+            <div className="w-full border-l-4 border-gray-300 pl-4 md:pl-12 flex flex-col gap-16">
               <p>
                 Our story began with a vision to revolutionize the way software
                 startups thrive in a competitive landscape. Founded by
@@ -108,7 +108,7 @@ export default function AboutUs() {
               </p>
             </div>
           </div>
-          <div className="flex flex-col uppercase ">
+          <div className="flex flex-col uppercase items-center ">
             {[
               {
                 id: 1,
@@ -141,7 +141,7 @@ export default function AboutUs() {
             ].map(({ id, bg_hex, value, title, text_color }) => (
               <div
                 key={id}
-                className={`text-center mt-[-30px] flex flex-col gap-2 justify-center items-center p-10 rounded-full aspect-square ${bg_hex} ${text_color}`}
+                className={` w-40 md:w-full text-center mt-[-10px] md:mt-[-30px] flex flex-col gap-2 justify-center items-center p-5 md:p-10 rounded-full aspect-square ${bg_hex} ${text_color}`}
               >
                 <h5 className="text-3xl font-semibold">{value}</h5>
                 <h6 className=" font-semibold text-sm uppercase">{title}</h6>
@@ -153,9 +153,9 @@ export default function AboutUs() {
 
       {/* our clients are backed*/}
       <section className="w-full bg-white flex justify-center">
-        <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16">
+        <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-0 md:my-8">
           <div className=" w-full max-w-screen-md flex flex-col gap-4">
-            <h3 className=" text-2xl md:text-4xl font-semibold">
+            <h3 className=" text-4xl md:text-5xl font-semibold">
               Our clients are backed by the best
             </h3>
             <p className=" text-grey_one-500">
@@ -190,7 +190,7 @@ export default function AboutUs() {
       <section className="w-full bg-white flex justify-center">
         <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16">
           <div className=" w-full max-w-screen-md flex flex-col gap-4">
-            <h3 className=" text-2xl md:text-4xl font-semibold">
+            <h3 className=" text-4xl md:text-5xl font-semibold">
               Our leadership & experience
             </h3>
           </div>
