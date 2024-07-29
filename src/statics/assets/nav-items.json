@@ -1,133 +1,154 @@
 [
   {
     "title": "What we do",
-    "url": "#",
+    "url": "/case-study",
+    "isMobile": false,
     "subMenu": true,
     "subMenuContent": [
       {
         "id": "1",
         "name": "services",
-        "url": "#",
+        "url": "/case-study",
         "subContentOne": [
           {
             "id": "1",
             "name": "software development",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "2",
             "name": "IT services for startups",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "3",
             "name": "Enterprise development",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           }
         ],
         "subContentTwo": [
           {
             "id": "1",
             "name": "mobile app development",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "2",
             "name": "web development",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "3",
             "name": "fractional CTO",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           }
         ]
       },
       {
         "id": "2",
         "name": "Industries",
-        "url": "#",
+        "url": "/case-study",
         "subContentOne": [
           {
             "id": "1",
             "name": "FinTech",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "2",
             "name": "EdTech",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "3",
             "name": "HealthTech",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           }
         ],
         "subContentTwo": [
           {
             "id": "1",
             "name": "PropTech",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "2",
             "name": "eCommerce",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "3",
             "name": "Marketing/Adtech",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           }
         ]
       },
       {
         "id": "3",
         "name": "Expertise",
-        "url": "#",
+        "url": "/case-study",
         "subContentOne": [
           {
             "id": "1",
             "name": "Cloud computing",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "2",
             "name": "AR/VR",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "3",
             "name": "Blockchain",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "4",
             "name": "Salesforce",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           }
         ],
         "subContentTwo": [
           {
             "id": "1",
             "name": "Internet of things",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "2",
             "name": "Semantic techbology & AI",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "3",
             "name": "big data",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           },
           {
             "id": "4",
             "name": "Cybersecurity",
-            "url": "#"
+            "url": "/case-study",
+            "description": ""
           }
         ]
       }
@@ -135,93 +156,99 @@
   },
   {
     "title": "Case Study",
+    "isMobile": true,
+
     "url": "/case-study",
     "subMenu": false,
     "subMenuContent": []
   },
   {
     "title": "Internship",
+    "isMobile": true,
+
     "url": "/internship",
     "subMenu": false,
     "subMenuContent": []
   },
   {
     "title": "About Us",
+    "isMobile": true,
+
     "url": "/about-us",
-    "subMenu": false,
+    "subMenu": true,
     "subMenuContent": [
       {
         "id": "1",
         "name": "Company",
-        "url": "#",
+        "url": "/about-us",
         "subContentOne": [
           {
             "id": "1",
-            "title": "Who we are",
+            "name": "Who we are",
             "description": "Impact on clients, communities and our people",
-            "url": "#"
+            "url": "/about-us"
           }
         ],
         "subContentTwo": [
           {
             "id": "1",
-            "title": "Internship",
+            "name": "Internship",
             "description": "Boost your career, boost global innovation",
-            "url": "#"
+            "url": "/about-us"
           }
         ]
       },
       {
         "id": "2",
         "name": "",
-        "url": "#",
+        "url": "/about-us",
         "subContentOne": [
           {
             "id": "1",
-            "title": "How we work",
+            "name": "How we work",
             "description": "Discover our formular for your success",
-            "url": "#"
+            "url": "/about-us"
           }
         ],
         "subContentTwo": [
           {
             "id": "1",
-            "title": "Paternship",
+            "name": "Paternship",
             "description": "We team up with  top in tech to deliver top-tier results",
-            "url": "#"
+            "url": "/about-us"
           }
         ]
       },
       {
         "id": "3",
         "name": "Delivery Models",
-        "url": "#",
+        "url": "/about-us",
         "subContentOne": [
           {
             "id": "1",
-            "title": "IT staff augmentation",
+            "name": "IT staff augmentation",
             "description": "We provide freelancers to help support/augment your internal IT team on your projects.",
-            "url": "#"
+            "url": "/about-us"
           },
           {
             "id": "2",
-            "title": "Dedicated Team",
+            "name": "Dedicated Team",
             "description": "Our subscription model provides you with a dedicated IT resource on a pay per use bases. ",
-            "url": "#"
+            "url": "/about-us"
           }
         ],
         "subContentTwo": [
           {
             "id": "1",
-            "title": "Software project outsourcing",
+            "name": "Software project outsourcing",
             "description": "You can outsource your entire software project to us for milestone deliveries.",
-            "url": "#"
+            "url": "/about-us"
           },
           {
             "id": "2",
-            "title": "Team Building",
+            "name": "Team Building",
             "description": "We help hire and build your own dedicated IT team to take your IT needs to the next level.",
-            "url": "#"
+            "url": "/about-us"
           }
         ]
       }

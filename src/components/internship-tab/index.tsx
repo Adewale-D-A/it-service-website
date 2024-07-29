@@ -12,7 +12,7 @@ export default function IntershipTab() {
   return (
     <div className="w-full">
       {/* tab toggler */}
-      <div className="w-full z-10 bg-grey_one-500/30 p-3 rounded-full flex flex-wrap gap-10 justify-center items-center">
+      <div className="w-full z-10 bg-grey_one-500/30 p-3 rounded-lg md:rounded-full flex flex-col md:flex-row flex-wrap gap-10 justify-center items-center">
         {[
           {
             id: 1,

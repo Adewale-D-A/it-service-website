@@ -8,7 +8,7 @@ export default function NavItems() {
         return (
           <div
             key={item?.title}
-            className={`flex items-center gap-2 group cursor-pointer w-full relative text-nowrap`}
+            className={`flex items-center gap-2 group cursor-pointer w-full text-nowrap hover:border-b hover:border-primary-500 pb-3 transition-colors`}
           >
             <Link
               href={item?.url}
@@ -44,36 +44,88 @@ export default function NavItems() {
                 </svg>
               </div>
             )}
-
             {item?.subMenu && (
-              <div className=" absolute top-0 left-0 z-20 hidden group-hover:flex w-full ">
-                <div className="mt-16 flex justify-center p-3 rounded-lg w-full shadow-md backgrop-bg-filter h-lvh">
-                  <div className=" flex flex-col gap-4 w-full px-3 max-w-screen-xl">
-                    {item?.subMenuContent.map(
-                      ({
-                        id,
-                        name,
-                        url,
-                      }: {
-                        id: string;
-                        name: string;
-                        url: string;
-                      }) => {
-                        return (
-                          <div
-                            key={id}
-                            className=" group/category grid grid-cols-2"
+              <div className=" absolute top-0 left-0 z-20 hidden group-hover:flex">
+                <div className="h-[100vh] w-[100vw] fixed top-20 left-0 backgrop-bg-filter"></div>
+                <div className="mt-16 flex justify-center rounded-lg shadow-md z-10 w-1vw">
+                  <div className=" flex flex-col gap-4 w-full px-3 max-w-screen-xl font-semibold bg-[#E6E6EF]">
+                    {item?.subMenuContent.map((childOne) => {
+                      return (
+                        <div
+                          key={childOne?.id}
+                          className=" group/category grid grid-cols-3 border-b border-grey_one-500 py-10 gap-16 text-wrap"
+                        >
+                          <Link
+                            href={childOne?.url}
+                            className=" w-full h-fit capitalize transition-all text-primary-500  "
                           >
-                            <Link
-                              href={url}
-                              className=" w-full h-fit hover:border-green-500 hover:text-green-500 border-b transition-all font-semibold "
-                            >
-                              {name}
-                            </Link>
+                            {childOne?.name}
+                          </Link>
+                          <div className=" flex flex-col gap-5  max-w-72 ">
+                            {childOne?.subContentOne.map((value) => {
+                              return (
+                                <div key={value?.id}>
+                                  {value?.description ? (
+                                    <div className="flex flex-col gap-4">
+                                      <Link
+                                        href={value?.url}
+                                        className=" w-full h-fit  transition-all underline "
+                                      >
+                                        {value?.name}
+                                      </Link>
+                                      <Link
+                                        href={value?.url}
+                                        className=" w-full h-fit  transition-all font-normal  "
+                                      >
+                                        {value?.description}
+                                      </Link>
+                                    </div>
+                                  ) : (
+                                    <Link
+                                      href={value?.url}
+                                      className=" w-full h-fit  transition-all underline"
+                                    >
+                                      {value?.name}
+                                    </Link>
+                                  )}
+                                </div>
+                              );
+                            })}
                           </div>
-                        );
-                      }
-                    )}
+                          <div className=" flex flex-col gap-4  max-w-72 ">
+                            {childOne?.subContentTwo.map((value) => {
+                              return (
+                                <div key={value?.id}>
+                                  {value?.description ? (
+                                    <div className="flex flex-col gap-4">
+                                      <Link
+                                        href={value?.url}
+                                        className=" w-full h-fit  transition-all underline "
+                                      >
+                                        {value?.name}
+                                      </Link>
+                                      <Link
+                                        href={value?.url}
+                                        className=" w-full h-fit  transition-all font-normal  "
+                                      >
+                                        {value?.description}
+                                      </Link>
+                                    </div>
+                                  ) : (
+                                    <Link
+                                      href={value?.url}
+                                      className=" w-full h-fit  transition-all underline"
+                                    >
+                                      {value?.name}
+                                    </Link>
+                                  )}
+                                </div>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      );
+                    })}
                   </div>
                 </div>
               </div>

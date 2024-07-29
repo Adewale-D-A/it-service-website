@@ -10,12 +10,12 @@ export default function NavMenu() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
     <>
-      <nav className="w-full flex flex-col items-center justify-center">
+      <nav className="w-full flex flex-col items-center justify-center ">
         <div className="w-full flex justify-between gap-4 max-w-screen-xl px-5 md:px-10 py-5">
           <Logo />
 
           {/* full menu on medium screens */}
-          <div className=" hidden justify-end md:flex">
+          <div className=" hidden justify-end md:flex relative ">
             <div className="w-full flex items-center justify-between md:gap-8 lg:gap-14">
               <NavItems />
               <LinkButton url="/contact-us">Let&apos;s talk</LinkButton>
