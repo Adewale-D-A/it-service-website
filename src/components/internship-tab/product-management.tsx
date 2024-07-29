@@ -14,7 +14,7 @@ export default function ProductManagementTab() {
           aspect of the development process with precision and excellence.
         </p>
       </div>
-      <div className="w-full grid grid-cols-2 gap-10">
+      <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-10">
         <Image
           src={"/product-management-tab-img-1.png"}
           alt={"mobile app development"}

@@ -12,12 +12,12 @@ export const metadata: Metadata = {
 export default function ContactUs() {
   return (
     <div className="w-full flex flex-col items-center justify-center">
-      <section className="w-full flex flex-col md:flex-row items-start gap-10 max-w-screen-xl px-5 md:px-10 my-16 py-10">
+      <section className="w-full flex flex-col md:flex-row items-start gap-10 max-w-screen-xl px-5 md:px-10 md:my-16 py-10">
         <div className="w-full flex-1 md:flex-[0.4] flex flex-col gap-10">
           <h6 className=" text-primary-500 text-md font-semibold">
             Let&apos;s hear you
           </h6>
-          <h2 className="text-3xl md:text-4xl lg:text-6xl font-semibold">
+          <h2 className="text-5xl lg:text-6xl max-w-xs md:max-w-full font-semibold">
             Contact our team
           </h2>
           <p>
@@ -40,9 +40,7 @@ export default function ContactUs() {
       <section className="w-full flex justify-center ">
         <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10 my-16">
           <div className=" w-full max-w-screen-md flex flex-col gap-4">
-            <h3 className=" text-2xl md:text-4xl font-semibold">
-              Why choose Minwalks
-            </h3>
+            <h3 className=" text-4xl font-semibold">Why choose Minwalks</h3>
             <p className=" text-grey_one-500">
               Choosing Mindwalks means choosing innovation, reliability, and
               expertise in the digital realm. We stand out for our deep
@@ -163,13 +161,11 @@ export default function ContactUs() {
       </section>
 
       {/* reviews and industries */}
-      <section className="w-full bg-white flex justify-center">
-        <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10 my-16">
-          <div className=" w-full flex flex-col gap-4">
-            <h3 className=" text-2xl md:text-4xl font-semibold">
-              What Industries and personalities say about us
-            </h3>
-          </div>
+      <section className="w-full bg-white flex justify-center py-10 md:py-16">
+        <div className="w-full flex flex-col gap-10 max-w-screen-xl px-5 md:px-10 mb-16 md:my-16">
+          <h3 className=" text-4xl font-semibold">
+            What Industries and personalities say about us
+          </h3>
           <Testimonials />
         </div>
       </section>

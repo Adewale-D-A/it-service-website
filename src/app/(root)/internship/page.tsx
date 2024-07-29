@@ -15,7 +15,7 @@ export default function Internship() {
     <div className="w-full flex flex-col items-center justify-center">
       <section className="w-full flex flex-col md:flex-row items-start gap-10 max-w-screen-xl px-5 md:px-10 my-16 py-10">
         <div className=" flex-1 md:flex-[0.6] flex flex-col gap-14">
-          <h2 className="text-3xl md:text-4xl lg:text-6xl font-bold  leading-tight">
+          <h2 className="text-4xl md:text-5xl  font-bold leading-tight md:leading-snug">
             We identify, train and empower African&apos;s next generational
             talent
           </h2>
@@ -42,7 +42,7 @@ export default function Internship() {
       </section>
 
       {/* trainee journey */}
-      <section className="w-full bg-white flex justify-center">
+      <section className="w-full bg-white flex justify-center overflow-hidden">
         <div className="w-full flex flex-col gap-10 max-w-screen-xl px-5 md:px-10 py-10 my-16">
           <h3 className=" text-2xl md:text-4xl font-semibold text-center">
             We take our trainees on a career journey based on their strength and

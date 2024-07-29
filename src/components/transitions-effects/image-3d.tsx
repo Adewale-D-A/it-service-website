@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Image3DEffect() {
   return (
-    <div className="image3d h-96 w-full realtive my-32">
+    <div className="image3d h-96 w-full realtive my-16 md:my-32">
       {[
         {
           id: 1,
