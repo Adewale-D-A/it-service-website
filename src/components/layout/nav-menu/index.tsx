@@ -45,9 +45,7 @@ export default function NavMenu() {
           </button>
         </div>
       </nav>
-      {isMenuOpen && (
-        <MobileMenu isMenuOpen={isMenuOpen} setIsMenuOpen={setIsMenuOpen} />
-      )}
+      <MobileMenu isMenuOpen={isMenuOpen} setIsMenuOpen={setIsMenuOpen} />
     </>
   );
 }
