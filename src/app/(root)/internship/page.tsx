@@ -44,7 +44,7 @@ export default function Internship() {
       {/* trainee journey */}
       <section className="w-full bg-white flex justify-center overflow-hidden">
         <div className="w-full flex flex-col gap-10 max-w-screen-xl px-5 md:px-10 py-10 my-16">
-          <h3 className=" text-2xl md:text-4xl font-semibold text-center">
+          <h3 className=" text-4xl font-semibold text-center">
             We take our trainees on a career journey based on their strength and
             interest in Technology paths
           </h3>
@@ -58,10 +58,14 @@ export default function Internship() {
       <section className="w-full bg-white flex justify-center">
         <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16 mb-24">
           <div className=" w-full max-w-screen-md flex flex-col gap-4">
-            <h3 className=" text-3xl md:text-5xl font-bold text-primary-500">
-              <span className=" font-normal">Join our Mind-blowing team,</span>
+            <h3 className=" text-3xl md:text-5xl font-bold text-primary-500 leading-snug">
+              <span className=" font-normal leading-snug">
+                Join our Mind-blowing team,
+              </span>
               <br />
-              building digitally-native products for software startups
+              <span className=" leading-snug">
+                building digitally-native products for software startups
+              </span>
             </h3>
           </div>
           <LinkButton url="/contact-us">Internship</LinkButton>
@@ -71,7 +75,7 @@ export default function Internship() {
       {/* reviews and industries */}
       <section className="w-full bg-white flex justify-center">
         <div className="w-full flex flex-col gap-10 max-w-screen-xl px-5 md:px-10 py-10 my-16">
-          <h3 className=" text-2xl md:text-4xl font-semibold text-center">
+          <h3 className="text-4xl font-semibold text-center">
             What Interns say about Mindwalks
           </h3>
           <Testimonials />

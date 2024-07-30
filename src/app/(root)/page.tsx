@@ -145,9 +145,7 @@ export default function Home() {
         <section className="w-full bg-white flex justify-center">
           <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10">
             <div className=" w-full max-w-screen-md flex flex-col gap-4">
-              <h3 className=" text-4xl md:text-4xl font-semibold">
-                Our Portfolio
-              </h3>
+              <h3 className=" text-4xl font-semibold">Our Portfolio</h3>
               <p className=" text-grey_one-500">
                 Our clients span across industries, including healthcare
                 providers, financial institutions, educational organization,
@@ -173,7 +171,7 @@ export default function Home() {
                     logo: "/99keys.svg",
                     name: "99Keys",
                     description:
-                      "99Apartment is designed to improve the efficiency of Apartment management operations, elevate real estate experiences by providing a seamless and user-friendly interface.",
+                      "99Keys is an all-in-one platform for finding and booking luxury spaces",
                     image: "/99kWeb.png",
                     background: "bg-custom-99keys-gradient",
                   },
@@ -208,10 +206,10 @@ export default function Home() {
                 {[
                   {
                     id: 1,
-                    logo: "/mia.svg",
+                    logo: "/fireside.svg",
                     name: "fireside",
                     description:
-                      "MIA is aimed to create a supportive environment where users can gain valuable insights, develop their skills and achieve their career objectives through guided mentorship. MIA is ready to elevate learning experiences and educational outcomes through scalable, interactive, and engaging platforms. They support personalized learning journeys and student engagement, streamlining mentorship programs and fostering collaboration",
+                      "Fireside is aimed to create a supportive environment where users can gain valuable insights, develop their skills and achieve their career objectives through guided mentorship. Fireside is ready to elevate learning experiences and educational outcomes through scalable, interactive, and engaging platforms. They support personalized learning journeys and student engagement, streamlining mentorship programs and fostering collaboration",
                     image: "/MentorsWeb.png",
                     background: "bg-custom-fireside-gradient",
                   },

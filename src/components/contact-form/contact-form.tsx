@@ -72,7 +72,7 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
             {
               id: "firstname",
               label: "First Name",
-              placeholder: "Enter your first name",
+              placeholder: "first name",
               type: "text",
               isRequired: true,
               state: firstname,
@@ -81,7 +81,7 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
             {
               id: "lastname",
               label: "Last Name",
-              placeholder: "Enter your last name",
+              placeholder: "last name",
               type: "text",
               isRequired: true,
               state: lastname,
@@ -90,7 +90,7 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
             {
               id: "business-email",
               label: "Business Email",
-              placeholder: "Enter your business email",
+              placeholder: "business email",
               type: "email",
               isRequired: true,
               state: businessEmail,
@@ -99,7 +99,7 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
             {
               id: "phone_number",
               label: "Phone Number",
-              placeholder: "Enter your phone number",
+              placeholder: "phone number",
               type: "number",
               isRequired: true,
               state: phone,
@@ -137,14 +137,14 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
             />
           ))}
         </div>
-        <div className="w-full grid grid-cols-1 md:grid-cols-2">
+        <div className="w-full grid grid-cols-1">
           <TextAreaInput
             value={message}
             name="message"
             setValue={setMessage}
             isRequired={true}
             id="message"
-            label={"How can we help"?.toUpperCase()}
+            label={"How can we help?".toUpperCase()}
             placeholder={"Write not more than 150 words"}
           />
         </div>
