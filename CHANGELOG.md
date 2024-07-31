@@ -1,3 +1,8 @@
+##### 31.07.2024
+
+> Fixes and corrections from teams
+> Mega menu corrections
+
 ##### 30.07.2024
 
 > Adjustments and corrections

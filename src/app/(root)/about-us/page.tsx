@@ -171,14 +171,14 @@ export default function AboutUs() {
             {partners.map(({ id, logo, name }) => (
               <div
                 key={id}
-                className={`w-full border p-3 rounded-lg hover:shadow-lg hover:shadow-black/20 transition-all cursor-pointer`}
+                className={`w-full border p-3 rounded-lg hover:shadow-lg shadow-md hover:shadow-black/20 transition-all cursor-pointer`}
               >
                 <Image
                   src={logo}
                   alt={name}
                   height={300}
                   width={300}
-                  className=" w-full h-24  object-contain"
+                  className=" w-full h-16  object-contain"
                 />
               </div>
             ))}
