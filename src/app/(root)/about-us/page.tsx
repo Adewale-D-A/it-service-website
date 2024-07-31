@@ -75,7 +75,7 @@ export default function AboutUs() {
         <div className="w-full flex flex-col md:flex-row gap-32 md:gap-10  max-w-screen-xl px-5 md:px-10 py-10 my-28">
           <div className="w-full flex flex-col gap-16 md:pr-24">
             <div className="w-full flex flex-col gap-3">
-              <h3 className=" text-4xl md:text-5xl font-semibold">Our Story</h3>
+              <h3 className=" text-4xl font-semibold">Our Story</h3>
             </div>
             <div className="w-full border-l-4 border-gray-300 pl-4 md:pl-12 flex flex-col gap-16">
               <p>
@@ -154,11 +154,11 @@ export default function AboutUs() {
       {/* our clients are backed*/}
       <section className="w-full bg-white flex justify-center">
         <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-0 md:my-8">
-          <div className=" w-full max-w-screen-md flex flex-col gap-4">
-            <h3 className=" text-4xl md:text-5xl font-semibold">
+          <div className=" w-full flex flex-col gap-4">
+            <h3 className=" text-4xl font-semibold">
               Our clients are backed by the best
             </h3>
-            <p className=" text-grey_one-500">
+            <p className=" text-grey_one-500 max-w-screen-md">
               Our commitment to excellence ensures that every client receives
               top-tier service, tailored specifically to their needs. Whether
               it&apos;s robust IT infrastructure, cutting-edge cybersecurity
@@ -171,14 +171,14 @@ export default function AboutUs() {
             {partners.map(({ id, logo, name }) => (
               <div
                 key={id}
-                className={`w-full shadow-md border p-3 rounded-lg  hover:scale-150 transition-all cursor-pointer`}
+                className={`w-full border p-3 rounded-lg hover:shadow-lg shadow-md hover:shadow-black/20 transition-all cursor-pointer`}
               >
                 <Image
                   src={logo}
                   alt={name}
                   height={300}
                   width={300}
-                  className=" w-full h-24  object-contain"
+                  className=" w-full h-16  object-contain"
                 />
               </div>
             ))}
@@ -190,7 +190,7 @@ export default function AboutUs() {
       <section className="w-full bg-white flex justify-center">
         <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16">
           <div className=" w-full max-w-screen-md flex flex-col gap-4">
-            <h3 className=" text-4xl md:text-5xl font-semibold">
+            <h3 className=" text-4xl font-semibold">
               Our leadership & experience
             </h3>
           </div>
@@ -218,10 +218,14 @@ export default function AboutUs() {
       <section className="w-full bg-white flex justify-center">
         <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16 mb-24">
           <div className=" w-full max-w-screen-md flex flex-col gap-4">
-            <h3 className=" text-3xl md:text-5xl font-bold text-primary-500">
-              <span className=" font-normal">Join our Mind-blowing team,</span>
+            <h3 className=" text-3xl md:text-5xl font-bold text-primary-500 leading-snug">
+              <span className=" font-normal leading-snug">
+                Join our Mind-blowing team,
+              </span>
               <br />
-              building digitally-native products for software startups
+              <span className=" leading-snug">
+                building digitally-native products for software startups
+              </span>
             </h3>
           </div>
           <LinkButton url="/contact-us">We&apos;re hiring</LinkButton>

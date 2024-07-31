@@ -12,8 +12,8 @@ export const metadata: Metadata = {
 export default function ContactUs() {
   return (
     <div className="w-full flex flex-col items-center justify-center">
-      <section className="w-full flex flex-col md:flex-row items-start gap-10 max-w-screen-xl px-5 md:px-10 md:my-16 py-10">
-        <div className="w-full flex-1 md:flex-[0.4] flex flex-col gap-10">
+      <section className="w-full flex flex-col md:flex-row items-start gap-10 md:gap-20 max-w-screen-xl px-5 md:px-10 md:my-16 py-10">
+        <div className="w-full flex-1 md:flex-[0.4] flex text-center flex-col gap-10">
           <h6 className=" text-primary-500 text-md font-semibold">
             Let&apos;s hear you
           </h6>
@@ -40,7 +40,7 @@ export default function ContactUs() {
       <section className="w-full flex justify-center ">
         <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10 my-16">
           <div className=" w-full max-w-screen-md flex flex-col gap-4">
-            <h3 className=" text-4xl font-semibold">Why choose Minwalks</h3>
+            <h3 className=" text-4xl font-semibold">Why choose Mindwalks</h3>
             <p className=" text-grey_one-500">
               Choosing Mindwalks means choosing innovation, reliability, and
               expertise in the digital realm. We stand out for our deep

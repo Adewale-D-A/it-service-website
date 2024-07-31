@@ -83,8 +83,8 @@ export default function ParticleAnimation() {
           };
           //get the current position of the mouse and subtract deviation from coordinate (0,0) position
           window.addEventListener("mousemove", (e) => {
-            (this.mouse.x = e.x - leftDeviation),
-              (this.mouse.y = e.y - topDeviation);
+            this.mouse.x = e.x - leftDeviation;
+            this.mouse.y = e.y - topDeviation;
           });
         }
         wrapText(text) {

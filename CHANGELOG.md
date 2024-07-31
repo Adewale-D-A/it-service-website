@@ -1,3 +1,12 @@
+##### 31.07.2024
+
+> Fixes and corrections from teams
+> Mega menu corrections
+
+##### 30.07.2024
+
+> Adjustments and corrections
+
 ##### 29.07.2024
 
 > Navigation menu (completed) - both desktop and mobile

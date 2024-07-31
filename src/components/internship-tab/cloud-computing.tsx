@@ -11,10 +11,9 @@ export default function CloudComputingTab() {
           At Mindwalks we are dedicated to helping employees grow
           professionally, providing a clear progression from entry-level to
           senior roles.
-        </p>
-        <p className=" text-grey_one-500">
-          We invest in our team members&apos; future, offering opportunities for
-          advancement from entry-level to senior leadership positions{" "}
+          <br /> We invest in our team members&apos; future, offering
+          opportunities for advancement from entry-level to senior leadership
+          positions{" "}
         </p>
       </div>
       <div className="w-full grid grid-cols-2 gap-10">

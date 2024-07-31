@@ -88,11 +88,11 @@ export default function AboutUs() {
                 },
                 {
                   id: 6,
-                  logo: "/morgen_green.svg",
-                  name: "Morgen Green",
+                  logo: "/99apartments.svg",
+                  name: "99Apartment",
                   description:
-                    "Morgen Green  is designed to improve the efficiency of Software management operations, to elevate IT services experiences by providing a seamless and user-friendly interface.",
-                  image: "/morgen_screen.png",
+                    "At 99Apartment, we believe that finding the perfect place to call home is the foundation of a fulfilling life. We are dedicated to providing a seamless and delightful apartment rental experience, connecting you with extraordinary spaces that elevate your lifestyle. With our extensive selection of premium apartments and personalized service, we are here to help you find your ideal sanctuary.",
+                  image: "/99apt_web.png",
                   background: "bg-custom-morgen-gradient",
                 },
               ].map(({ id, logo, name, description, image, background }) => (
@@ -130,10 +130,10 @@ export default function AboutUs() {
               {[
                 {
                   id: 1,
-                  logo: "/mia.svg",
-                  name: "MIA",
+                  logo: "/fireside.svg",
+                  name: "fireside",
                   description:
-                    "MIA is aimed to create a supportive environment where users can gain valuable insights, develop their skills and achieve their career objectives through guided mentorship. MIA is ready to elevate learning experiences and educational outcomes through scalable, interactive, and engaging platforms. They support personalized learning journeys and student engagement, streamlining mentorship programs and fostering collaboration",
+                    "Fireside is aimed to create a supportive environment where users can gain valuable insights, develop their skills and achieve their career objectives through guided mentorship. Fireside is ready to elevate learning experiences and educational outcomes through scalable, interactive, and engaging platforms. They support personalized learning journeys and student engagement, streamlining mentorship programs and fostering collaboration",
                   image: "/MentorsWeb.png",
                   background: "bg-custom-fireside-gradient",
                 },
