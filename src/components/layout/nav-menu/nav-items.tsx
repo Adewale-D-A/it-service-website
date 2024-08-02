@@ -109,15 +109,19 @@ export default function NavItems() {
                     // style={{ marginLeft: offset?.left }}
                     className={`flex flex-col gap-4 px-3 font-semibold group-hover:flex bg-[#E6E6EF] w-[100vw]`}
                   >
-                    {item?.subMenuContent.map((childOne) => {
+                    {item?.subMenuContent.map((childOne, index) => {
                       return (
                         <div
                           key={childOne?.id}
-                          className=" w-full group/category flex border-b-[1px] border-[#B0B0B4]/30 py-10 gap-16 text-wrap"
+                          className={`w-full group/category flex ${
+                            item?.subMenuContent[index + 1]?.name
+                              ? "border-b-[1px] border-[#B0B0B4]/30"
+                              : ""
+                          }  py-10 gap-16 text-wrap`}
                         >
                           <Link
                             href={childOne?.url}
-                            className=" max-w-72 h-fit flex-[0.2] capitalize transition-all text-primary-500  "
+                            className={`max-w-72 h-fit flex-[0.2] capitalize transition-all text-primary-500`}
                           >
                             {childOne?.name}
                           </Link>
@@ -166,7 +170,7 @@ export default function NavItems() {
                                       </Link>
                                       <Link
                                         href={value?.url}
-                                        className=" w-full h-fit  transition-all font-normal capitalize  "
+                                        className=" w-full h-fit  transition-all font-normal  "
                                       >
                                         {value?.description}
                                       </Link>
@@ -174,7 +178,7 @@ export default function NavItems() {
                                   ) : (
                                     <Link
                                       href={value?.url}
-                                      className=" w-full h-fit  transition-all underline"
+                                      className=" w-full h-fit  transition-all underline capitalize"
                                     >
                                       {value?.name}
                                     </Link>
