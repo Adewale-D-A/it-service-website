@@ -169,13 +169,13 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
           </div>
         )}
         <div className=" flex flex-col gap-10 mt-10">
-          <div className=" flex flex-col md:flex-row gap-4 items-start">
+          <div className=" flex flex-col md:flex-row-reverse gap-4 items-start">
             <LoadingButton
               type="submit"
               isSubmitting={isSubmitting}
               isDisabled={false}
             >
-              Let&apos;s talk
+              Submit
             </LoadingButton>
 
             <div className=" font-semibold">

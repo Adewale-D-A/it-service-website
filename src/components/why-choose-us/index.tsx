@@ -22,7 +22,7 @@ export default function WhyChooseUse() {
           ),
           title: "Develop Ideas",
           description:
-            "This service fosters creativity and innovation, collaborating closely with your team to align concepts with strategic goals. We leverage market insights and user feedback through structured ideation, prototyping, and testing to ensure feasibility and user acceptance. Our goal is to solve challenges and position your business as an industry leader.",
+            "This service fosters creativity and innovation, collaborating closely with your team to align concepts with strategic goals.",
         },
         {
           id: 2,
@@ -44,7 +44,7 @@ export default function WhyChooseUse() {
           ),
           title: "Execute, iterate",
           description:
-            "This service ensures effective strategy implementation and continuous refinement. We deploy your plan with precision, monitor progress using KPIs, and adapt through regular feedback and agile methods. This iterative process fosters innovation, enhances efficiency, and keeps initiatives aligned with evolving goals. Trust us to execute your vision for sustained success.",
+            "This service ensures effective strategy implementation and continuous refinement.",
         },
         {
           id: 3,
@@ -65,7 +65,7 @@ export default function WhyChooseUse() {
           ),
           title: "Plan Strategy",
           description:
-            "This service provides a structured approach to achieving business goals. We analyze your current state, develop a vision, and set tailored objectives. Our strategic roadmap details steps, timelines, and resources, including risk management. Regular reviews track progress and adjustments. Partner with us for a robust plan driving growth and success.",
+            "This service provides a structured approach to achieving business goals.",
         },
         {
           id: 4,
@@ -87,7 +87,7 @@ export default function WhyChooseUse() {
           ),
           title: "Research, Ideate",
           description:
-            "This service drives innovation by conducting market and competitor analysis, identifying trends, and performing user research. We generate and validate concepts through ideation and prototyping, ensuring user-centric solutions. Our approach reduces risks, enhances success, and transforms insights into strategies that drive growth and differentiate your business. Let's realize your ideas.",
+            "This service drives innovation by conducting market and competitor analysis, identifying trends, and performing user research.",
         },
       ].map(({ id, title, icon, description }) => (
         <div

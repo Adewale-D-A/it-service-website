@@ -38,8 +38,8 @@ export default function NavItems() {
       const navRefPosition = navRef?.current;
       const topOffset = navRefPosition?.offsetTop;
       const leftOffset = navRefPosition?.offsetLeft;
-      const width = navRefPosition?.clientWidth;
-      setOffSet({ left: leftOffset, top: topOffset, width: width });
+      const parentWidth = navRefPosition?.parentElement?.clientWidth;
+      setOffSet({ left: leftOffset, top: topOffset, width: parentWidth });
     };
     updateState();
     // Add a listener for changes to the screen size
@@ -58,7 +58,7 @@ export default function NavItems() {
         return (
           <div
             key={item?.title}
-            className={`flex items-center gap-2 group cursor-pointer w-full text-nowrap hover:border-b hover:border-primary-500 transition-all`}
+            className={`flex items-center gap-2 group cursor-pointer w-full text-nowrap hover:border-b-4 hover:border-primary-500 transition-all`}
           >
             <Link
               href={item?.url}
@@ -66,7 +66,7 @@ export default function NavItems() {
                 setOpenMenu(true);
                 setHoverContent(item.subMenuContent);
               }}
-              className="  group-hover:cursor-pointer transition-all z-20 text-sm py-4 flex items-center gap-2"
+              className="  group-hover:cursor-pointer transition-all z-20 text-sm py-[18px] flex items-center gap-2"
             >
               {item?.title}
               {item?.subMenu && (
@@ -103,16 +103,17 @@ export default function NavItems() {
                 <div className="mt-20 flex justify-center items-stretch rounded-lg shadow-md z-10 w-[100vw]">
                   <div
                     style={{ width: offset?.left }}
-                    className=" w-full top-dropdown-height backgrop-bg-filter"
+                    className=" w-full top-dropdown-height backgrop-bg-filter border-t border-gray-400"
                     onMouseEnter={() => setOpenMenu(false)}
                   ></div>
                   <div
                     // style={{ marginLeft: offset?.left }}
-                    className={`flex flex-col gap-4 px-3 font-semibold group-hover:flex bg-[#E6E6EF] w-[100vw]`}
+                    className={`flex flex-col gap-4 px-3 font-semibold group-hover:flex bg-[#E6E6EF] w-[100vw] border-t border-gray-400`}
                   >
                     {item?.subMenuContent.map((childOne, index) => {
                       return (
                         <div
+                          style={{ maxWidth: `${offset.width + 100}px` }}
                           key={childOne?.id}
                           className={`w-full group/category flex ${
                             item?.subMenuContent[index + 1]?.name
@@ -201,11 +202,3 @@ export default function NavItems() {
     </div>
   );
 }
-
-// {item?.subMenuContent[index + 1]?.name && (
-//   <div
-//    style={{ width: `${offset?.width}px` }}
-//    className=" h-[1px] bg-red-500"
-//  ></div>
-//   )}
-// );

@@ -77,35 +77,50 @@ export default function AboutUs() {
             <div className="w-full flex flex-col gap-3">
               <h3 className=" text-4xl font-semibold">Our Story</h3>
             </div>
-            <div className="w-full border-l-4 border-gray-300 pl-4 md:pl-12 flex flex-col gap-16">
-              <p>
-                Our story began with a vision to revolutionize the way software
-                startups thrive in a competitive landscape. Founded by
-                passionate technologists, we set out to bridge the gap between
-                innovation and execution. From our humble beginnings, we&apos;ve
-                grown into a trusted partner for startups worldwide, leveraging
-                cutting-edge technology to solve complex challenges. Fueled by a
-                commitment to excellence and client success, we&apos;ve forged
-                lasting relationships and empowered countless startups to turn
-                their ideas into reality.
-              </p>
-              <p>
-                Today, we continue to innovate, evolve, and shape the future of
-                technology, one partnership at a time. Our journey started with
-                a shared belief: that every software startup has the potential
-                to make a transformative impact. From day one, we&apos;ve been
-                driven by a passion for innovation and a commitment to
-                empowering entrepreneurs.{" "}
-              </p>
-              <p>
-                Through dedication and expertise, we&apos;ve grown alongside our
-                clients, overcoming obstacles and celebrating milestones
-                together. Our story is defined by collaboration, resilience, and
-                a relentless pursuit of excellence. As we continue to evolve,
-                our mission remains clear: to inspire and support startups in
-                achieving their ambitions, shaping a brighter future through
-                technology.{" "}
-              </p>
+            <div className="w-full flex flex-col">
+              <div className=" flex gap-6 items-stretch">
+                <div className=" flex items-center flex-col">
+                  <div className=" w-10 h-10 aspect-square border-2 border-primary-500 rounded-full"></div>
+                  <div className=" w-[2px] h-full bg-black"></div>
+                </div>
+                <p className=" pb-16">
+                  Our story began with a vision to revolutionize the way
+                  software startups thrive in a competitive landscape. Founded
+                  by passionate technologists, we set out to bridge the gap
+                  between innovation and execution. From our humble beginnings,
+                  we&apos;ve grown into a trusted partner for startups
+                  worldwide, leveraging cutting-edge technology to solve complex
+                  challenges. Fueled by a commitment to excellence and client
+                  success, we&apos;ve forged lasting relationships and empowered
+                  countless startups to turn their ideas into reality.
+                </p>
+              </div>
+              <div className=" flex gap-6 items-stretch">
+                <div className=" flex items-center flex-col">
+                  <div className=" w-10 h-10 aspect-square border-2 border-primary-500 rounded-full"></div>
+                  <div className="w-[2px] h-full bg-black"></div>
+                </div>
+                <p className=" pb-16">
+                  Today, we continue to innovate, evolve, and shape the future
+                  of technology, one partnership at a time. Our journey started
+                  with a shared belief: that every software startup has the
+                  potential to make a transformative impact. From day one,
+                  we&apos;ve been driven by a passion for innovation and a
+                  commitment to empowering entrepreneurs.{" "}
+                </p>
+              </div>
+              <div className=" flex items-start gap-6">
+                <div className=" w-10 h-10 aspect-square border border-primary-500 rounded-full"></div>
+                <p>
+                  Through dedication and expertise, we&apos;ve grown alongside
+                  our clients, overcoming obstacles and celebrating milestones
+                  together. Our story is defined by collaboration, resilience,
+                  and a relentless pursuit of excellence. As we continue to
+                  evolve, our mission remains clear: to inspire and support
+                  startups in achieving their ambitions, shaping a brighter
+                  future through technology.{" "}
+                </p>
+              </div>
             </div>
           </div>
           <div className="flex flex-col uppercase items-center ">
@@ -127,7 +142,7 @@ export default function AboutUs() {
               {
                 id: 3,
                 bg_hex: "bg-[#000134E0]",
-                value: "50 +",
+                value: "50+",
                 title: "Hires",
                 text_color: "text-white",
               },

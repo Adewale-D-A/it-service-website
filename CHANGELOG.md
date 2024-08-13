@@ -1,6 +1,7 @@
 ##### 13.08.2024
 
-> View corrections
+> Mega menu corrections
+> Views corrections
 
 ##### 2.08.2024
 
