@@ -1,3 +1,12 @@
+##### 13.08.2024
+
+> Mega menu corrections
+> Views corrections
+
+##### 2.08.2024
+
+> On-demand services content update
+
 ##### 31.07.2024
 
 > Fixes and corrections from teams

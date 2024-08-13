@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 export default function NavItems() {
   const navRef = useRef() as any;
 
-  const [offset, setOffSet] = useState({ left: 0, top: 0 });
+  const [offset, setOffSet] = useState({ left: 0, top: 0, width: 0 });
 
   //populate state with hovered sub menu content
   const [hoverContent, setHoverContent] = useState<
@@ -38,7 +38,8 @@ export default function NavItems() {
       const navRefPosition = navRef?.current;
       const topOffset = navRefPosition?.offsetTop;
       const leftOffset = navRefPosition?.offsetLeft;
-      setOffSet({ left: leftOffset, top: topOffset });
+      const parentWidth = navRefPosition?.parentElement?.clientWidth;
+      setOffSet({ left: leftOffset, top: topOffset, width: parentWidth });
     };
     updateState();
     // Add a listener for changes to the screen size
@@ -57,7 +58,7 @@ export default function NavItems() {
         return (
           <div
             key={item?.title}
-            className={`flex items-center gap-2 group cursor-pointer w-full text-nowrap hover:border-b hover:border-primary-500 transition-all`}
+            className={`flex items-center gap-2 group cursor-pointer w-full text-nowrap hover:border-b-4 hover:border-primary-500 transition-all`}
           >
             <Link
               href={item?.url}
@@ -65,7 +66,7 @@ export default function NavItems() {
                 setOpenMenu(true);
                 setHoverContent(item.subMenuContent);
               }}
-              className="  group-hover:cursor-pointer transition-all z-20 text-sm py-4 flex items-center gap-2"
+              className="  group-hover:cursor-pointer transition-all z-20 text-sm py-[18px] flex items-center gap-2"
             >
               {item?.title}
               {item?.subMenu && (
@@ -102,22 +103,27 @@ export default function NavItems() {
                 <div className="mt-20 flex justify-center items-stretch rounded-lg shadow-md z-10 w-[100vw]">
                   <div
                     style={{ width: offset?.left }}
-                    className=" w-full h-full backgrop-bg-filter"
+                    className=" w-full top-dropdown-height backgrop-bg-filter border-t border-gray-400"
                     onMouseEnter={() => setOpenMenu(false)}
                   ></div>
                   <div
                     // style={{ marginLeft: offset?.left }}
-                    className={`flex flex-col gap-4 px-3 font-semibold group-hover:flex bg-[#E6E6EF] w-[100vw]`}
+                    className={`flex flex-col gap-4 px-3 font-semibold group-hover:flex bg-[#E6E6EF] w-[100vw] border-t border-gray-400`}
                   >
-                    {item?.subMenuContent.map((childOne) => {
+                    {item?.subMenuContent.map((childOne, index) => {
                       return (
                         <div
+                          style={{ maxWidth: `${offset.width + 100}px` }}
                           key={childOne?.id}
-                          className=" w-full group/category flex border-b-[1px] border-[#B0B0B4]/30 py-10 gap-16 text-wrap"
+                          className={`w-full group/category flex ${
+                            item?.subMenuContent[index + 1]?.name
+                              ? "border-b-[1px] border-[#B0B0B4]/30"
+                              : ""
+                          }  py-10 gap-16 text-wrap`}
                         >
                           <Link
                             href={childOne?.url}
-                            className=" max-w-72 h-fit flex-[0.2] capitalize transition-all text-primary-500  "
+                            className={`max-w-72 h-fit flex-[0.2] capitalize transition-all text-primary-500`}
                           >
                             {childOne?.name}
                           </Link>
@@ -166,7 +172,7 @@ export default function NavItems() {
                                       </Link>
                                       <Link
                                         href={value?.url}
-                                        className=" w-full h-fit  transition-all font-normal capitalize  "
+                                        className=" w-full h-fit  transition-all font-normal  "
                                       >
                                         {value?.description}
                                       </Link>
@@ -174,7 +180,7 @@ export default function NavItems() {
                                   ) : (
                                     <Link
                                       href={value?.url}
-                                      className=" w-full h-fit  transition-all underline"
+                                      className=" w-full h-fit  transition-all underline capitalize"
                                     >
                                       {value?.name}
                                     </Link>

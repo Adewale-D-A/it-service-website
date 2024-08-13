@@ -14,6 +14,10 @@ body {
   }
 }
 
+/* menu dropdown full height */
+.top-dropdown-height {
+  min-height: calc(100vh - 80px);
+}
 /* background blury filter */
 
 .backgrop-bg-filter {

@@ -27,8 +27,8 @@ export default function AboutUs() {
             </p>
           </div>
           <div className="w-full flex items-center justify-center gap-4 flex-wrap">
-            <LinkButton url="#">Let&apos;s talk</LinkButton>
-            <LinkButton variant={2} url="#">
+            <LinkButton url="/contact-us">Let&apos;s talk</LinkButton>
+            <LinkButton variant={2} url="/contact-us">
               Get quotation
             </LinkButton>
           </div>
@@ -98,10 +98,10 @@ export default function AboutUs() {
               ].map(({ id, logo, name, description, image, background }) => (
                 <div
                   key={id}
-                  className={`w-full rounded-lg flex flex-col gap-10 justify-between`}
+                  className={`w-full rounded-lg flex flex-col gap-10 items-stretch`}
                 >
                   <div
-                    className={`w-full ${background} rounded-lg flex flex-col gap-5 text-grey_one-600 font-semibold`}
+                    className={`w-full ${background} h-[600px] rounded-lg flex flex-col gap-5 text-grey_one-600 font-semibold`}
                   >
                     <div className=" w-full p-10 flex flex-col gap-5 items-start">
                       <Image

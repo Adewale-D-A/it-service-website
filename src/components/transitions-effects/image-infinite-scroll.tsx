@@ -22,7 +22,7 @@ export default function InfiniteScroll() {
             alt={name}
             height={300}
             width={300}
-            className={`w-full h-16 object-contain `}
+            className={`w-full h-16 aspect-square object-contain `}
           />
         </div>
       ))}
