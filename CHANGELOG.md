@@ -1,5 +1,6 @@
 ##### 13.08.2024
 
+> Landing page loading delay swipes reduction
 > Mega menu corrections
 > Views corrections
 

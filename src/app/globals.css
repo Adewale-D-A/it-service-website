@@ -195,12 +195,12 @@ body {
 /* full page animation, background shapes movement*/
 
 .loader-ctn {
-  animation: moveone 3s ease-in-out 2;
+  animation: moveone 3s ease-in-out 1;
   transition: all;
   transform: scaleX(0);
 }
 .loader-ctn-2 {
-  animation: movetwo 3s ease-in-out 2;
+  animation: movetwo 3s ease-in-out 1;
   transition: all;
   transform: scaleX(0);
 }

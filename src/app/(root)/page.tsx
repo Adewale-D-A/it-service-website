@@ -325,7 +325,7 @@ export default function Home() {
                     className={`text-primary-500 rounded-lg flex flex-col items-start md:p-4`}
                   >
                     <h6 className=" font-semibold text-6xl text-nowrap ">
-                      {number} +
+                      {number}+
                     </h6>
                     <p className=" text-sm uppercase">{title}</p>
                   </div>
