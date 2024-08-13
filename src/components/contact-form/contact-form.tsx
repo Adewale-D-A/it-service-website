@@ -130,8 +130,8 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
               inputType={item?.type}
               value={item?.state}
               setValue={item?.setState}
-              label={item?.label?.toUpperCase()}
-              placeholder={item?.placeholder}
+              label={""}
+              placeholder={item?.placeholder?.toUpperCase()}
               isRequired={item?.isRequired}
               id={item?.id}
             />
@@ -144,8 +144,8 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
             setValue={setMessage}
             isRequired={true}
             id="message"
-            label={"How can we help?".toUpperCase()}
-            placeholder={"Write not more than 150 words"}
+            label={""}
+            placeholder={"How can we help? Write not more than 150 words"?.toUpperCase()}
           />
         </div>
         {errorMessage && (
@@ -169,31 +169,27 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
           </div>
         )}
         <div className=" flex flex-col gap-10 mt-10">
-          <LoadingButton
-            type="submit"
-            isSubmitting={isSubmitting}
-            isDisabled={false}
-          >
-            Let&apos;s talk
-          </LoadingButton>
-          <div className=" font-semibold">
-            <span>By submitting this form, you agree to Mindwalks </span>
-            <Link href={"#"} className=" underline">
-              Terms of Service
-            </Link>{" "}
-              and{" "}
-            <Link href={"#"} className=" underline">
-              Privacy Policy
-            </Link>
-            .  
+          <div className=" flex flex-col md:flex-row gap-4 items-start">
+            <LoadingButton
+              type="submit"
+              isSubmitting={isSubmitting}
+              isDisabled={false}
+            >
+              Let&apos;s talk
+            </LoadingButton>
+
+            <div className=" font-semibold">
+              <span>By submitting this form, you agree to Mindwalks </span>
+              <Link href={"#"} className=" underline">
+                Terms of Service
+              </Link>{" "}
+                and{" "}
+              <Link href={"#"} className=" underline">
+                Privacy Policy
+              </Link>
+              .  
+            </div>
           </div>
-          <p className=" font-semibold">
-            Looking for help with the product?{" "}
-            <Link href={"#"} className=" underline">
-              Go to the help center
-            </Link>
-             
-          </p>
         </div>
       </form>
       <SuccessModal

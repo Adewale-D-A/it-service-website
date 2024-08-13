@@ -29,7 +29,7 @@ export default function AboutUs() {
             unique challenges and opportunities that startups face, offering
             tailored solutions to meet their specific needs.
           </p>
-          <LinkButton url="#">Let&apos;s talk</LinkButton>
+          <LinkButton url="/contact-us">Let&apos;s talk</LinkButton>
         </div>
         <div className="w-full">
           <Image
@@ -120,14 +120,14 @@ export default function AboutUs() {
               {
                 id: 2,
                 bg_hex: "bg-[#8A8AB5AD]",
-                value: "2000",
-                title: "companies",
+                value: "800",
+                title: "products",
                 text_color: "text-primary-500",
               },
               {
                 id: 3,
                 bg_hex: "bg-[#000134E0]",
-                value: "25 +",
+                value: "50 +",
                 title: "Hires",
                 text_color: "text-white",
               },
@@ -135,7 +135,7 @@ export default function AboutUs() {
                 id: 4,
                 bg_hex: "bg-[#106B18D6]",
                 value: "$300k",
-                title: "Revenuw",
+                title: "Revenue",
                 text_color: "text-white",
               },
             ].map(({ id, bg_hex, value, title, text_color }) => (

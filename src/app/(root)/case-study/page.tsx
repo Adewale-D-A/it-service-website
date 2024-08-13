@@ -27,8 +27,8 @@ export default function AboutUs() {
             </p>
           </div>
           <div className="w-full flex items-center justify-center gap-4 flex-wrap">
-            <LinkButton url="#">Let&apos;s talk</LinkButton>
-            <LinkButton variant={2} url="#">
+            <LinkButton url="/contact-us">Let&apos;s talk</LinkButton>
+            <LinkButton variant={2} url="/contact-us">
               Get quotation
             </LinkButton>
           </div>

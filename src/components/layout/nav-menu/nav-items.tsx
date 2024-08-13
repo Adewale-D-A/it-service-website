@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 export default function NavItems() {
   const navRef = useRef() as any;
 
-  const [offset, setOffSet] = useState({ left: 0, top: 0 });
+  const [offset, setOffSet] = useState({ left: 0, top: 0, width: 0 });
 
   //populate state with hovered sub menu content
   const [hoverContent, setHoverContent] = useState<
@@ -38,7 +38,8 @@ export default function NavItems() {
       const navRefPosition = navRef?.current;
       const topOffset = navRefPosition?.offsetTop;
       const leftOffset = navRefPosition?.offsetLeft;
-      setOffSet({ left: leftOffset, top: topOffset });
+      const width = navRefPosition?.clientWidth;
+      setOffSet({ left: leftOffset, top: topOffset, width: width });
     };
     updateState();
     // Add a listener for changes to the screen size
@@ -102,7 +103,7 @@ export default function NavItems() {
                 <div className="mt-20 flex justify-center items-stretch rounded-lg shadow-md z-10 w-[100vw]">
                   <div
                     style={{ width: offset?.left }}
-                    className=" w-full h-full backgrop-bg-filter"
+                    className=" w-full top-dropdown-height backgrop-bg-filter"
                     onMouseEnter={() => setOpenMenu(false)}
                   ></div>
                   <div
@@ -200,3 +201,11 @@ export default function NavItems() {
     </div>
   );
 }
+
+// {item?.subMenuContent[index + 1]?.name && (
+//   <div
+//    style={{ width: `${offset?.width}px` }}
+//    className=" h-[1px] bg-red-500"
+//  ></div>
+//   )}
+// );

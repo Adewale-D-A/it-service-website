@@ -242,7 +242,7 @@ export default function Home() {
                 ))}
               </div>
               <div className=" w-full flex justify-center my-10">
-                <LinkButton url="/contact-us">View more case study</LinkButton>
+                <LinkButton url="/case-study">View more case study</LinkButton>
               </div>
             </div>
           </div>
@@ -293,7 +293,7 @@ export default function Home() {
               </p>
             </div>
             <div className="w-full flex md:flex-row flex-col items-center gap-5 my-16">
-              <div className="w-full ">
+              {/* <div className="w-full ">
                 <Image
                   src={"/presence_map.png"}
                   alt="Mindwalks presence"
@@ -301,30 +301,30 @@ export default function Home() {
                   width={1000}
                   className="w-full h-auto"
                 />
-              </div>
-              <div className="flex md:w-fit justify-between md:justify-center flex-wrap w-full md:flex-col flex-row gap-4 md:px-10">
+              </div> */}
+              <div className="flex md:w-full justify-between flex-wrap w-full  flex-row gap-4 md:px-10">
                 {[
                   {
                     id: 1,
-                    title: "companies",
-                    number: 2000,
+                    title: "products",
+                    number: 800,
                   },
                   {
                     id: 2,
                     title: "hires",
-                    number: 1000,
+                    number: 50,
                   },
                   {
                     id: 3,
-                    title: "hires",
-                    number: 1000,
+                    title: "technologies",
+                    number: 80,
                   },
                 ].map(({ id, title, number }) => (
                   <div
                     key={id}
                     className={`text-primary-500 rounded-lg flex flex-col items-start md:p-4`}
                   >
-                    <h6 className=" font-semibold text-2xl md:text-3xl text-nowrap ">
+                    <h6 className=" font-semibold text-6xl text-nowrap ">
                       {number} +
                     </h6>
                     <p className=" text-sm uppercase">{title}</p>
