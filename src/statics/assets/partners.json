@@ -1,13 +1,18 @@
 [
   {
-    "id": 1,
-    "logo": "/oat.svg",
-    "name": "OAT"
-  },
-  {
     "id": 2,
     "logo": "/99apartments.svg",
     "name": "99Apartments"
+  },
+  {
+    "id": 21,
+    "logo": "/infinite-scroll-adjuster.png",
+    "name": "scroll-adjuster"
+  },
+  {
+    "id": 1,
+    "logo": "/oat.svg",
+    "name": "OAT"
   },
   {
     "id": 3,
@@ -60,11 +65,6 @@
     "name": "Socialiga"
   },
   {
-    "id": 13,
-    "logo": "/get-shisha-lounge.svg",
-    "name": "Get Shisha Lounge"
-  },
-  {
     "id": 14,
     "logo": "/uba.png",
     "name": "UBA"
@@ -83,6 +83,16 @@
     "id": 17,
     "logo": "/fireside_2.png",
     "name": "Fireside"
+  },
+  {
+    "id": 13,
+    "logo": "/get-shisha-lounge.svg",
+    "name": "Get Shisha Lounge"
+  },
+  {
+    "id": 20,
+    "logo": "/infinite-scroll-adjuster.png",
+    "name": "scroll-adjuster"
   },
   {
     "id": 18,

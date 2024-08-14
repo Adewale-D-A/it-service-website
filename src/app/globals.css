@@ -124,9 +124,9 @@ body {
 }
 
 .item {
-  width: 100px;
+  /* width: 100px; */
   left: var(--max);
-  animation: scrollLeft 30s linear infinite;
+  animation: var(---animate);
 }
 .item1 {
   animation-delay: var(--delay);
