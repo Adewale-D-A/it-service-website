@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "image": "/logo192.png",
+    "name": "Jideson Akin",
+    "position": "VP Mindwalks Limited",
+    "comment": "We appreciate their proactive communication and dedication to finding the right IT solutions that fit our unique business environment. Their commitment to quality is evident in every interaction; they go above and beyond to ensure our systems are secure and running smoothly."
+  },
+  {
+    "id": 2,
+    "image": "/logo192.png",
+    "name": "Ede Uke",
+    "position": "C.E.O Trybz",
+    "comment": "Working with them feels like having a trusted partner rather than a vendor; they genuinely care about our success and it shows. Their commitment to quality is evident in every interaction; they go above and beyond to ensure our systems are secure and running smoothly."
+  },
+  {
+    "id": 3,
+    "image": "/logo192.png",
+    "name": "Collins Ada",
+    "position": "C.E.O Ajax FC",
+    "comment": "They are responsive, reliable, and consistently deliver on promises, making them a cornerstone of our IT strategy. Their team doesn’t just provide solutions, they immerse themselves in our challenges, offering strategic insights that truly align with our goals"
+  }
+]

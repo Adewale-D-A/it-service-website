@@ -1,0 +1,262 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* {
+  box-sizing: border-box;
+}
+body {
+  color: #33333d;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* menu dropdown full height */
+.top-dropdown-height {
+  min-height: calc(100vh - 80px);
+}
+/* background blury filter */
+
+.backgrop-bg-filter {
+  background-color: rgb(54, 79, 0, 0.2);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 5px;
+}
+
+/* changing text effect */
+.text-changer {
+  width: 0;
+  overflow: hidden;
+  text-wrap: nowrap;
+  animation: showtext 20s infinite;
+}
+.text-changer::before {
+  content: "";
+  animation: words 20s infinite;
+  transition: all;
+}
+.text-changer::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 100%;
+  /* border-left: 2px solid white; */
+  right: 0px;
+  transition: all;
+  /* animation: cursor 0.9s infinite; */
+}
+/* @keyframes cursor {
+  to {
+    border-left: 2px solid #33347e;
+  }
+} */
+@keyframes words {
+  0%,
+  25% {
+    content: "mobile apps";
+  }
+  26%,
+  50% {
+    content: "web apps";
+  }
+  51%,
+  75% {
+    content: "reliable apps";
+  }
+  76%,
+  100% {
+    content: "robust products";
+  }
+}
+
+@keyframes showtext {
+  10%,
+  20%,
+  30%,
+  50%,
+  55%,
+  70%,
+  75%,
+  90%,
+  95% {
+    width: 0;
+  }
+  5%,
+  25%,
+  45%,
+  50%,
+  70%,
+  75%,
+  100% {
+    width: 100%;
+  }
+}
+/* mobile apps, web app, reliable app, robust product */
+
+/* infinte scroll animations */
+
+.wrapper {
+  margin-inline: auto;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0),
+    rgba(0, 0, 0, 1) 20%,
+    rgba(0, 0, 0, 1) 80%,
+    rgba(0, 0, 0, 0)
+  );
+  mask-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0),
+    rgba(0, 0, 0, 1) 20%,
+    rgba(0, 0, 0, 1) 80%,
+    rgba(0, 0, 0, 0)
+  );
+}
+
+@keyframes scrollLeft {
+  to {
+    left: -200px;
+  }
+}
+
+.item {
+  /* width: 100px; */
+  left: var(--max);
+  animation: var(---animate);
+}
+.item1 {
+  animation-delay: var(--delay);
+}
+
+.item2 {
+  animation-delay: var(--delay);
+}
+
+.item3 {
+  animation-delay: var(--delay);
+}
+
+.item4 {
+  animation-delay: var(--delay);
+}
+
+.item5 {
+  animation-delay: var(--delay);
+}
+
+.item6 {
+  animation-delay: var(--delay);
+}
+
+.item7 {
+  animation-delay: var(--delay);
+}
+
+.item8 {
+  animation-delay: var(--delay);
+}
+.item9 {
+  animation-delay: var(--delay);
+}
+.item10 {
+  animation-delay: var(--delay);
+}
+.item11 {
+  animation-delay: var(--delay);
+}
+.item12 {
+  animation-delay: var(--delay);
+}
+.item13 {
+  animation-delay: var(--delay);
+}
+.item14 {
+  animation-delay: var(--delay);
+}
+.item15 {
+  animation-delay: var(--delay);
+}
+.item16 {
+  animation-delay: var(--delay);
+}
+.item17 {
+  animation-delay: var(--delay);
+}
+.item18 {
+  animation-delay: var(--delay);
+}
+.item19 {
+  animation-delay: var(--delay);
+}
+/* full page animation, background shapes movement*/
+
+.loader-ctn {
+  animation: moveone 3s ease-in-out 1;
+  transition: all;
+  transform: scaleX(0);
+}
+.loader-ctn-2 {
+  animation: movetwo 3s ease-in-out 1;
+  transition: all;
+  transform: scaleX(0);
+}
+
+@keyframes moveone {
+  0% {
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+  50% {
+    transform: scaleX(1);
+    transform-origin: right;
+    background-color: #f4d048;
+  }
+  100% {
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+}
+
+@keyframes movetwo {
+  0% {
+    transform: scaleX(0);
+    transform-origin: right;
+  }
+  50% {
+    transform: scaleX(1);
+    transform-origin: left;
+    background-color: #33347e;
+  }
+  100% {
+    transform: scaleX(0);
+    transform-origin: right;
+  }
+}
+
+/* image 3d transition */
+.image3d {
+  transform-style: preserve-3d;
+  animation: movedabout 30s linear infinite;
+}
+@keyframes movedabout {
+  0% {
+    transform: perspective(1000px) rotateY(0deg);
+  }
+  100% {
+    transform: perspective(1000px) rotateY(360deg);
+  }
+}
+/* .image3d:hover {
+  animation-play-state: paused;
+} */
+.image3d div {
+  transform-origin: center;
+  transform-style: preserve-3d;
+  transform: rotateY(calc(var(--tag) * 45deg)) translateZ(400px);
+  -webkit-box-reflect: below 0px
+    linear-gradient(transparent, transparent, #0004);
+}

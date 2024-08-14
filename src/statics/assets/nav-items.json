@@ -1,0 +1,257 @@
+[
+  {
+    "title": "What we do",
+    "url": "/case-study",
+    "isMobile": false,
+    "subMenu": true,
+    "subMenuContent": [
+      {
+        "id": "1",
+        "name": "services",
+        "url": "/case-study",
+        "subContentOne": [
+          {
+            "id": "1",
+            "name": "software development",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "2",
+            "name": "IT services for startups",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "3",
+            "name": "Enterprise development",
+            "url": "/case-study",
+            "description": ""
+          }
+        ],
+        "subContentTwo": [
+          {
+            "id": "1",
+            "name": "mobile app development",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "2",
+            "name": "web development",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "3",
+            "name": "fractional CTO",
+            "url": "/case-study",
+            "description": ""
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "name": "Industries",
+        "url": "/case-study",
+        "subContentOne": [
+          {
+            "id": "1",
+            "name": "FinTech",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "2",
+            "name": "EdTech",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "3",
+            "name": "HealthTech",
+            "url": "/case-study",
+            "description": ""
+          }
+        ],
+        "subContentTwo": [
+          {
+            "id": "1",
+            "name": "PropTech",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "2",
+            "name": "eCommerce",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "3",
+            "name": "Marketing/Adtech",
+            "url": "/case-study",
+            "description": ""
+          }
+        ]
+      },
+      {
+        "id": "3",
+        "name": "Expertise",
+        "url": "/case-study",
+        "subContentOne": [
+          {
+            "id": "1",
+            "name": "Cloud computing",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "2",
+            "name": "AR/VR",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "3",
+            "name": "Blockchain",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "4",
+            "name": "Salesforce",
+            "url": "/case-study",
+            "description": ""
+          }
+        ],
+        "subContentTwo": [
+          {
+            "id": "1",
+            "name": "Internet of things",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "2",
+            "name": "Semantic techbology & AI",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "3",
+            "name": "big data",
+            "url": "/case-study",
+            "description": ""
+          },
+          {
+            "id": "4",
+            "name": "Cybersecurity",
+            "url": "/case-study",
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Case Study",
+    "isMobile": true,
+
+    "url": "/case-study",
+    "subMenu": false,
+    "subMenuContent": []
+  },
+  {
+    "title": "Internship",
+    "isMobile": true,
+
+    "url": "/internship",
+    "subMenu": false,
+    "subMenuContent": []
+  },
+  {
+    "title": "About Us",
+    "isMobile": true,
+
+    "url": "/about-us",
+    "subMenu": true,
+    "subMenuContent": [
+      {
+        "id": "1",
+        "name": "Company",
+        "url": "/about-us",
+        "subContentOne": [
+          {
+            "id": "1",
+            "name": "Who we are",
+            "description": "Impact on clients, communities and our people",
+            "url": "/about-us"
+          }
+        ],
+        "subContentTwo": [
+          {
+            "id": "1",
+            "name": "Internship",
+            "description": "Boost your career, boost global innovation",
+            "url": "/about-us"
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "name": "",
+        "url": "/about-us",
+        "subContentOne": [
+          {
+            "id": "1",
+            "name": "How we work",
+            "description": "Discover our formular for your success",
+            "url": "/about-us"
+          }
+        ],
+        "subContentTwo": [
+          {
+            "id": "1",
+            "name": "Paternship",
+            "description": "We team up with  top in tech to deliver top-tier results",
+            "url": "/about-us"
+          }
+        ]
+      },
+      {
+        "id": "3",
+        "name": "Delivery Models",
+        "url": "/about-us",
+        "subContentOne": [
+          {
+            "id": "1",
+            "name": "IT staff augmentation",
+            "description": "We provide freelancers to help support/augment your internal IT team on your projects.",
+            "url": "/about-us"
+          },
+          {
+            "id": "2",
+            "name": "Dedicated Team",
+            "description": "Our subscription model provides you with a dedicated IT resource on a pay per use bases. ",
+            "url": "/about-us"
+          }
+        ],
+        "subContentTwo": [
+          {
+            "id": "1",
+            "name": "Software project outsourcing",
+            "description": "You can outsource your entire software project to us for milestone deliveries.",
+            "url": "/about-us"
+          },
+          {
+            "id": "2",
+            "name": "Team Building",
+            "description": "We help hire and build your own dedicated IT team to take your IT needs to the next level.",
+            "url": "/about-us"
+          }
+        ]
+      }
+    ]
+  }
+]
