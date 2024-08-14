@@ -1,3 +1,7 @@
+##### 14.08.2024
+
+> Infinite scroll logic readjustment for equal image heights
+
 ##### 13.08.2024
 
 > Landing page loading delay swipes reduction
