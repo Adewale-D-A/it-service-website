@@ -55,7 +55,7 @@ export default function Home() {
         {/* what we do  */}
         <section className="w-full bg-white flex justify-center ">
           <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10 my-16">
-            <div className=" w-full max-w-screen-md flex flex-col gap-4">
+            <div className=" w-full flex flex-col gap-4">
               <h3 className=" text-4xl font-semibold">
                 We nurture talents, from entry to senior level
               </h3>
@@ -145,7 +145,7 @@ export default function Home() {
         {/* our porfolio  */}
         <section className="w-full bg-white flex justify-center">
           <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10">
-            <div className=" w-full max-w-screen-md flex flex-col gap-4">
+            <div className=" w-full flex flex-col gap-4">
               <h3 className=" text-4xl font-semibold">Our Portfolio</h3>
               <p className=" text-grey_one-500">
                 Our clients span across industries, including healthcare
@@ -263,7 +263,7 @@ export default function Home() {
         {/* on-demand services  */}
         <section className="w-fullflex justify-center ">
           <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10 my-16">
-            <div className=" w-full max-w-screen-md flex flex-col gap-4">
+            <div className=" w-full flex flex-col gap-4">
               <h3 className=" text-4xl font-semibold">On-demand services</h3>
               <p className=" text-grey_one-500">
                 In today’s fast-paced digital landscape, businesses need to stay
@@ -281,7 +281,7 @@ export default function Home() {
         {/* our presence  */}
         <section className="w-full bg-white flex justify-center">
           <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10 my-16">
-            <div className=" w-full max-w-screen-md flex flex-col gap-4">
+            <div className=" w-full flex flex-col gap-4">
               <h3 className=" text-4xl font-semibold">
                 Our presence is felt all over
               </h3>
@@ -348,7 +348,7 @@ export default function Home() {
         {/* our blog */}
         <section className="w-full bg-white flex justify-center">
           <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10">
-            <div className=" w-full max-w-screen-md flex flex-col gap-4">
+            <div className=" w-full flex flex-col gap-4">
               <h3 className=" text-4xl font-semibold">Our Blog</h3>
               <p className=" text-grey_one-500">
                 Figma ipsum component variant main layer. Arrow scale align

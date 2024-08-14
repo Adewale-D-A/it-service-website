@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import LinkButton from "@/components/buttons/links";
 import IntershipTab from "@/components/internship-tab";
 import Testimonials from "@/components/reviews";
+import InternshipForm from "@/components/internship-form";
 
 export const metadata: Metadata = {
   title: "Internship",
@@ -68,7 +69,8 @@ export default function Internship() {
               </span>
             </h3>
           </div>
-          <LinkButton url="/contact-us">Internship</LinkButton>
+          <InternshipForm />
+          {/* <LinkButton url="/contact-us">Internship</LinkButton> */}
         </div>
       </section>
 

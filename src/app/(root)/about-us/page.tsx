@@ -173,7 +173,7 @@ export default function AboutUs() {
             <h3 className=" text-4xl font-semibold">
               Our clients are backed by the best
             </h3>
-            <p className=" text-grey_one-500 max-w-screen-md">
+            <p className=" text-grey_one-500">
               Our commitment to excellence ensures that every client receives
               top-tier service, tailored specifically to their needs. Whether
               it&apos;s robust IT infrastructure, cutting-edge cybersecurity
@@ -183,20 +183,24 @@ export default function AboutUs() {
             </p>
           </div>
           <div className="w-full grid grid-cols-2 md:grid-cols-5 items-center gap-8">
-            {partners.map(({ id, logo, name }) => (
-              <div
-                key={id}
-                className={`w-full border p-3 rounded-lg hover:shadow-lg shadow-md hover:shadow-black/20 transition-all cursor-pointer`}
-              >
-                <Image
-                  src={logo}
-                  alt={name}
-                  height={300}
-                  width={300}
-                  className=" w-full h-16  object-contain"
-                />
-              </div>
-            ))}
+            {partners.map(({ id, logo, name }) => {
+              if (!(name === "scroll-adjuster")) {
+                return (
+                  <div
+                    key={id}
+                    className={`w-full border p-3 rounded-lg hover:shadow-lg shadow-md hover:shadow-black/20 transition-all cursor-pointer`}
+                  >
+                    <Image
+                      src={logo}
+                      alt={name}
+                      height={300}
+                      width={300}
+                      className=" w-full h-16  object-contain"
+                    />
+                  </div>
+                );
+              } else return;
+            })}
           </div>
         </div>
       </section>
@@ -204,7 +208,7 @@ export default function AboutUs() {
       {/* our leadership & experience*/}
       <section className="w-full bg-white flex justify-center">
         <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16">
-          <div className=" w-full max-w-screen-md flex flex-col gap-4">
+          <div className=" w-full flex flex-col gap-4">
             <h3 className=" text-4xl font-semibold">
               Our leadership & experience
             </h3>
@@ -232,7 +236,7 @@ export default function AboutUs() {
       {/* join us*/}
       <section className="w-full bg-white flex justify-center">
         <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16 mb-24">
-          <div className=" w-full max-w-screen-md flex flex-col gap-4">
+          <div className=" w-full flex flex-col gap-4">
             <h3 className=" text-3xl md:text-5xl font-bold text-primary-500 leading-snug">
               <span className=" font-normal leading-snug">
                 Join our Mind-blowing team,

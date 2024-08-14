@@ -4,10 +4,12 @@ import Link from "next/link";
 
 import navList from "@/statics/assets/nav-items.json";
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 
 export default function NavItems() {
   const navRef = useRef() as any;
 
+  const pathname = usePathname();
   const [offset, setOffSet] = useState({ left: 0, top: 0, width: 0 });
 
   //populate state with hovered sub menu content
@@ -58,7 +60,11 @@ export default function NavItems() {
         return (
           <div
             key={item?.title}
-            className={`flex items-center gap-2 group cursor-pointer w-full text-nowrap hover:border-b-4 hover:border-primary-500 transition-all`}
+            className={`flex items-center gap-2 group cursor-pointer w-full text-nowrap ${
+              pathname.includes(item?.url)
+                ? "border-b-4 border-primary-500 "
+                : ""
+            } hover:border-b-4 hover:border-primary-500 transition-all`}
           >
             <Link
               href={item?.url}
