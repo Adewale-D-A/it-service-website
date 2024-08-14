@@ -12,7 +12,7 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
   const form = useRef() as any;
 
   const service_id = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || "";
-  const template_id = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || "";
+  const template_id = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID_CONTACT || "";
   const public_key = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || "";
 
   const [firstname, setFirstname] = useState("");
@@ -55,8 +55,8 @@ export default function ContactForm({ closeModal }: { closeModal?: Function }) {
         setBusinessEmail("");
         setJobTitle("");
         setMessage("");
-      } catch (error) {
-        setErrorMessage("please try again later");
+      } catch (error: any) {
+        setErrorMessage(error?.text ? error?.text : "please try again later");
       } finally {
         setIsSubmitting(false);
       }

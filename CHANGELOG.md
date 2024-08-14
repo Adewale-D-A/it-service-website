@@ -1,5 +1,6 @@
 ##### 14.08.2024
 
+> Template IDS separations
 > Internship form field using email JS
 > Text width restriction adjustments
 > Infinite scroll logic readjustment for equal image heights

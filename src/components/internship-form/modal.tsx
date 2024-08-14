@@ -23,7 +23,8 @@ export default function InternshipModal({
   const form = useRef() as any;
 
   const service_id = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || "";
-  const template_id = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || "";
+  const template_id =
+    process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID_INTERNSHIP || "";
   const public_key = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || "";
 
   const [firstname, setFirstname] = useState("");
