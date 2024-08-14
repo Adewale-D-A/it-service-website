@@ -40,7 +40,7 @@ export default function ContactUs() {
       {/* on-demand services  */}
       <section className="w-full flex justify-center ">
         <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10 my-16">
-          <div className=" w-full max-w-screen-md flex flex-col gap-4">
+          <div className=" w-full  flex flex-col gap-4">
             <h3 className=" text-4xl font-semibold">Why choose Mindwalks</h3>
             <p className=" text-grey_one-500">
               Choosing Mindwalks means choosing innovation, reliability, and

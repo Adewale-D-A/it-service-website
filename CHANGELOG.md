@@ -1,5 +1,6 @@
 ##### 14.08.2024
 
+> Text width restriction adjustments
 > Infinite scroll logic readjustment for equal image heights
 
 ##### 13.08.2024
