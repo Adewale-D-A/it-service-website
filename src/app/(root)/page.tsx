@@ -339,14 +339,14 @@ export default function Home() {
         <section className="w-full bg-white flex justify-center">
           <div className="w-full flex flex-col gap-10 max-w-screen-xl px-5 md:px-10 mb-16 md:my-16">
             <h3 className=" text-4xl font-semibold">
-              What Industries and personalities say about us
+              What Industries Personalities say about us
             </h3>
             <Testimonials />
           </div>
         </section>
 
         {/* our blog */}
-        <section className="w-full bg-white flex justify-center">
+        {/* <section className="w-full bg-white flex justify-center">
           <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10">
             <div className=" w-full flex flex-col gap-4">
               <h3 className=" text-4xl font-semibold">Our Blog</h3>
@@ -427,7 +427,7 @@ export default function Home() {
               )}
             </div>
           </div>
-        </section>
+        </section> */}
       </div>
     </PageDelayLoader>
   );

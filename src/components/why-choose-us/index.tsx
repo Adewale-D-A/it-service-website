@@ -20,7 +20,7 @@ export default function WhyChooseUse() {
               />
             </svg>
           ),
-          title: "Research, Ideate",
+          title: "Research & Ideate",
           description:
             "This service drives innovation by conducting market and competitor analysis, identifying trends, and performing user research.",
         },
@@ -63,7 +63,7 @@ export default function WhyChooseUse() {
               />
             </svg>
           ),
-          title: "Plan Strategy",
+          title: "Plan & Strategise",
           description:
             "This service provides a structured approach to achieving business goals.",
         },
@@ -85,7 +85,7 @@ export default function WhyChooseUse() {
               <path d="M4.5 13.5a.5.5 0 0 1-1 0V3.707L2.354 4.854a.5.5 0 1 1-.708-.708l2-1.999.007-.007a.5.5 0 0 1 .7.006l2 2a.5.5 0 1 1-.707.708L4.5 3.707z" />
             </svg>
           ),
-          title: "Execute, iterate",
+          title: "Execute & iterate",
           description:
             "This service ensures effective strategy implementation and continuous refinement.",
         },

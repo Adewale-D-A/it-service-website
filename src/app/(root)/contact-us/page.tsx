@@ -66,7 +66,7 @@ export default function ContactUs() {
       <section className="w-full bg-white flex justify-center py-10 md:py-16">
         <div className="w-full flex flex-col gap-10 max-w-screen-xl px-5 md:px-10 mb-16 md:my-16">
           <h3 className=" text-4xl font-semibold">
-            What Industries and personalities say about us
+            What Industries Personalities say about us
           </h3>
           <Testimonials />
         </div>

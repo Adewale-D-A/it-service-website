@@ -9,7 +9,7 @@ import Team from "@/components/cards/team";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: "Built for software statrtups",
+  description: "Building software for statrtups and traditional companies",
 };
 
 export default function AboutUs() {
@@ -19,12 +19,12 @@ export default function AboutUs() {
         <div className=" flex flex-col gap-10">
           <div className="text-4xl md:text-5xl font-bold  leading-tight">
             <h2>
-              Built for software <br />
-              startups
+            Building software for global organisations <br />
+
             </h2>
           </div>
           <p>
-            Our specialized services are crafted with software startups in mind,
+            Our specialized services are crafted with startups and global companies in mind,
             designed to fuel innovation and accelerate growth. We understand the
             unique challenges and opportunities that startups face, offering
             tailored solutions to meet their specific needs.
@@ -49,13 +49,12 @@ export default function AboutUs() {
             <div className="  flex-1 md:flex-[0.4] flex flex-col gap-3">
               <h5 className=" font-semibold">OUR MISSION</h5>
               <h2 className=" text-3xl md:text-4xl text-primary-500 font-semibold">
-                Built for software <br />
-                startups
+              Building software for global organisations
               </h2>
             </div>
             <div className=" flex-1 md:flex-[0.6] mt-24 md:mt-52">
               <p>
-                Our mission is to empower software startups with innovative
+                Our mission is to empower startup and traditional companies with innovative
                 technology solutions that drive growth, efficiency, and success.
                 We are dedicated to fostering a culture of creativity and
                 collaboration, providing tailored services that support our
@@ -85,7 +84,7 @@ export default function AboutUs() {
                 </div>
                 <p className=" pb-16">
                   Our story began with a vision to revolutionize the way
-                  software startups thrive in a competitive landscape. Founded
+                  startups thrive in a competitive landscape. Founded
                   by passionate technologists, we set out to bridge the gap
                   between innovation and execution. From our humble beginnings,
                   we&apos;ve grown into a trusted partner for startups
@@ -103,7 +102,7 @@ export default function AboutUs() {
                 <p className=" pb-16">
                   Today, we continue to innovate, evolve, and shape the future
                   of technology, one partnership at a time. Our journey started
-                  with a shared belief: that every software startup has the
+                  with a shared belief: that every startup has the
                   potential to make a transformative impact. From day one,
                   we&apos;ve been driven by a passion for innovation and a
                   commitment to empowering entrepreneurs.{" "}
@@ -243,7 +242,7 @@ export default function AboutUs() {
               </span>
               <br />
               <span className=" leading-snug">
-                building digitally-native products for software startups
+                building digitally-native products for startups and traditional companies
               </span>
             </h3>
           </div>
