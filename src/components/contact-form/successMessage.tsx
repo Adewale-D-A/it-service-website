@@ -7,10 +7,12 @@ const SuccessModal = ({
   openSuccessModal,
   setOpenSuccessModal,
   closeMainModal,
+  message,
 }: {
   openSuccessModal: boolean;
   setOpenSuccessModal: Function;
   closeMainModal?: Function;
+  message?: { title: string; description: string };
 }) => {
   const handleClose = useCallback(() => {
     setOpenSuccessModal(false);
@@ -83,9 +85,13 @@ const SuccessModal = ({
                       />
                     </svg>
 
-                    <h4 className=" font-semibold text-3xl">Message Sent</h4>
+                    <h4 className=" font-semibold text-3xl">
+                      {message ? message?.title : "Message Sent"}
+                    </h4>
                     <p className=" text-sm text-gray-500">
-                      Your message has been sent successfully
+                      {message
+                        ? message?.description
+                        : "Your message has been sent successfully"}
                     </p>
                     <button
                       type="button"
