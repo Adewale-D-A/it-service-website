@@ -1,3 +1,9 @@
+##### 15.08.2024
+
+> Infinite scroll logic redefinition
+> Semantic Technology and AI Image update
+> Reviews change logic update
+
 ##### 14.08.2024
 
 > Template IDS separations

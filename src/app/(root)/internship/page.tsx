@@ -8,7 +8,7 @@ import InternshipForm from "@/components/internship-form";
 export const metadata: Metadata = {
   title: "Internship",
   description:
-    "We identify, train and empower African's next generational talent",
+    "We identify, train and empower Africa's next generational talent",
 };
 
 export default function Internship() {
@@ -17,7 +17,7 @@ export default function Internship() {
       <section className="w-full flex flex-col md:flex-row items-start gap-10 max-w-screen-xl px-5 md:px-10 my-16 py-10">
         <div className=" flex-1 md:flex-[0.6] flex flex-col gap-14">
           <h2 className="text-4xl md:text-5xl  font-bold leading-tight md:leading-snug">
-            We identify, train and empower African&apos;s next generational
+            We identify, train and empower Africa&apos;s next generational
             talent
           </h2>
           <p>
@@ -64,8 +64,8 @@ export default function Internship() {
                 Join our Mind-blowing team,
               </span>
               <br />
-              <span className=" leading-snug">
-                building digitally-native products for software startups
+              <span className="leading-snug">
+                building digitally-native products for startups and traditional companies
               </span>
             </h3>
           </div>

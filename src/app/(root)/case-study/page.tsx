@@ -22,7 +22,7 @@ export default function AboutUs() {
             </div>
             <p>
               Our products are crafted with precision to meet the diverse needs
-              of modern businesses, ensuring efficiency, security, and
+              of modern businesses, ensuring efficiency, security and
               scalability.
             </p>
           </div>

@@ -5,7 +5,7 @@ export default function ProductManagementTab() {
     <div className="w-full flex flex-col gap-5">
       <div className=" w-full flex flex-col gap-4">
         <h3 className=" text-2xl md:text-4xl font-semibold">
-          Why choose Minwalks
+          Why choose Mindwalks
         </h3>
         <p className=" text-grey_one-500">
           Choosing Mindwalks means choosing innovation, reliability, and

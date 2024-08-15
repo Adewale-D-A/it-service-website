@@ -23,7 +23,7 @@ export default function Image3DEffect() {
       ].map(({ id, image }, index) => (
         <div
           key={id}
-          className=" absolute top-0 left-0 w-full h-full"
+          className=" absolute top-0 left-0 w-full h-full reflection"
           style={
             {
               "--tag": `${index + 1}`,
