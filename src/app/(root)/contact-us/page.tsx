@@ -13,8 +13,8 @@ export const metadata: Metadata = {
 export default function ContactUs() {
   return (
     <div className="w-full flex flex-col items-center justify-center">
-      <section className="w-full flex flex-col md:flex-row items-start gap-10 md:gap-20 max-w-screen-xl px-5 md:px-10 md:my-16 py-10">
-        <div className="w-full flex-1 md:flex-[0.4] flex text-right flex-col gap-10">
+      <section className="w-full grid grid-cols-1 md:grid-cols-2 items-start gap-10 md:gap-20 max-w-screen-xl px-5 md:px-10 md:my-16 py-10">
+        <div className="w-full flex text-right flex-col gap-10">
           <h6 className=" text-primary-500 text-md font-semibold">
             Let&apos;s hear you
           </h6>
@@ -33,7 +33,7 @@ export default function ContactUs() {
           </p>
           <InfiniteScroll />
         </div>
-        <div className="w-full flex-1 md:flex-[0.6]">
+        <div className="w-full">
           <ContactForm />
         </div>
       </section>

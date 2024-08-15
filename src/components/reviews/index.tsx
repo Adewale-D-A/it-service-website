@@ -70,6 +70,7 @@ const Testimonials = () => {
                 type="button"
                 title="pagination-numbering"
                 key={index}
+                onClick={() => setTestimonialsPgVisited(index)}
                 className={`w-3 hover:border-4 hover:w-5 hover:border-green-600 h-auto aspect-square rounded-full transition-all ${"bg-primary-500"}`}
               ></button>
             );
