@@ -135,7 +135,7 @@ export default function InternshipModal({
                       // enctype="multipart/form-data"
                       // method="post"
                     >
-                      <div className=" w-full grid grid-cols-1 md:grid-cols-2 gap-10">
+                      <div className=" w-full grid grid-cols-1 md:grid-cols-2 gap-8">
                         {[
                           {
                             id: "firstname",
@@ -186,6 +186,8 @@ export default function InternshipModal({
                             id={item?.id}
                           />
                         ))}
+                      </div>
+                      <div className="w-full grid grid-cols-1 gap-8">
                         <SelectField
                           value={internshipArea}
                           setValue={setInternshipArea}
@@ -226,16 +228,14 @@ export default function InternshipModal({
                           ))}
                         </SelectField>
 
-                        <FileField
+                        {/* <FileField
                           name={"cv"}
                           setValue={setCv}
                           label={""}
                           placeholder={"upload CV"?.toUpperCase()}
                           isRequired={false}
                           id={"cv-upload"}
-                        />
-                      </div>
-                      <div className="w-full grid grid-cols-1">
+                        /> */}
                         <TextAreaInput
                           value={shortBio}
                           name="bio"

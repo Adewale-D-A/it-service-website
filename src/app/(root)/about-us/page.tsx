@@ -6,6 +6,8 @@ import LinkButton from "@/components/buttons/links";
 import partners from "@/statics/assets/partners.json";
 import leadership from "@/statics/assets/team.json";
 import Team from "@/components/cards/team";
+import JoinUsContent from "@/components/join-us-content";
+import WeAreHiringForm from "@/components/we-are-hiring-form";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -19,15 +21,15 @@ export default function AboutUs() {
         <div className=" flex flex-col gap-10">
           <div className="text-4xl md:text-5xl font-bold  leading-tight">
             <h2>
-            Building software for global organisations <br />
-
+              Building software for global organisations <br />
             </h2>
           </div>
           <p>
-            Our specialized services are crafted with startups and global companies in mind,
-            designed to fuel innovation and accelerate growth. We understand the
-            unique challenges and opportunities that startups face, offering
-            tailored solutions to meet their specific needs.
+            Our specialized services are crafted with startups and global
+            companies in mind, designed to fuel innovation and accelerate
+            growth. We understand the unique challenges and opportunities that
+            startups face, offering tailored solutions to meet their specific
+            needs.
           </p>
           <LinkButton url="/contact-us">Let&apos;s talk</LinkButton>
         </div>
@@ -49,20 +51,20 @@ export default function AboutUs() {
             <div className="  flex-1 md:flex-[0.4] flex flex-col gap-3">
               <h5 className=" font-semibold">OUR MISSION</h5>
               <h2 className=" text-3xl md:text-4xl text-primary-500 font-semibold">
-              Building software for global organisations
+                Building software for global organisations
               </h2>
             </div>
             <div className=" flex-1 md:flex-[0.6] mt-24 md:mt-52">
               <p>
-                Our mission is to empower startup and traditional companies with innovative
-                technology solutions that drive growth, efficiency, and success.
-                We are dedicated to fostering a culture of creativity and
-                collaboration, providing tailored services that support our
-                clients&apos; journey from ideation to market leadership. By
-                delivering reliable, scalable, and cost-effective IT solutions,
-                we aim to be the strategic partner startups trust to navigate
-                challenges, seize opportunities, and achieve sustainable growth
-                in a dynamic digital world.
+                Our mission is to empower startup and traditional companies with
+                innovative technology solutions that drive growth, efficiency,
+                and success. We are dedicated to fostering a culture of
+                creativity and collaboration, providing tailored services that
+                support our clients&apos; journey from ideation to market
+                leadership. By delivering reliable, scalable, and cost-effective
+                IT solutions, we aim to be the strategic partner startups trust
+                to navigate challenges, seize opportunities, and achieve
+                sustainable growth in a dynamic digital world.
               </p>
             </div>
           </div>
@@ -84,9 +86,9 @@ export default function AboutUs() {
                 </div>
                 <p className=" pb-16">
                   Our story began with a vision to revolutionize the way
-                  startups thrive in a competitive landscape. Founded
-                  by passionate technologists, we set out to bridge the gap
-                  between innovation and execution. From our humble beginnings,
+                  startups thrive in a competitive landscape. Founded by
+                  passionate technologists, we set out to bridge the gap between
+                  innovation and execution. From our humble beginnings,
                   we&apos;ve grown into a trusted partner for startups
                   worldwide, leveraging cutting-edge technology to solve complex
                   challenges. Fueled by a commitment to excellence and client
@@ -102,10 +104,10 @@ export default function AboutUs() {
                 <p className=" pb-16">
                   Today, we continue to innovate, evolve, and shape the future
                   of technology, one partnership at a time. Our journey started
-                  with a shared belief: that every startup has the
-                  potential to make a transformative impact. From day one,
-                  we&apos;ve been driven by a passion for innovation and a
-                  commitment to empowering entrepreneurs.{" "}
+                  with a shared belief: that every startup has the potential to
+                  make a transformative impact. From day one, we&apos;ve been
+                  driven by a passion for innovation and a commitment to
+                  empowering entrepreneurs.{" "}
                 </p>
               </div>
               <div className=" flex items-start gap-6">
@@ -134,14 +136,14 @@ export default function AboutUs() {
               {
                 id: 2,
                 bg_hex: "bg-[#8A8AB5AD]",
-                value: "800",
+                value: "50",
                 title: "products",
                 text_color: "text-primary-500",
               },
               {
                 id: 3,
                 bg_hex: "bg-[#000134E0]",
-                value: "50+",
+                value: "25+",
                 title: "Hires",
                 text_color: "text-white",
               },
@@ -235,18 +237,8 @@ export default function AboutUs() {
       {/* join us*/}
       <section className="w-full bg-white flex justify-center">
         <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16 mb-24">
-          <div className=" w-full flex flex-col gap-4">
-            <h3 className=" text-3xl md:text-5xl font-bold text-primary-500 leading-snug">
-              <span className=" font-normal leading-snug">
-                Join our Mind-blowing team,
-              </span>
-              <br />
-              <span className=" leading-snug">
-                building digitally-native products for startups and traditional companies
-              </span>
-            </h3>
-          </div>
-          <LinkButton url="/contact-us">We&apos;re hiring</LinkButton>
+          <JoinUsContent />
+          <WeAreHiringForm />
         </div>
       </section>
     </div>

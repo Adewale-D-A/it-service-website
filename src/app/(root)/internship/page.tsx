@@ -4,6 +4,7 @@ import LinkButton from "@/components/buttons/links";
 import IntershipTab from "@/components/internship-tab";
 import Testimonials from "@/components/reviews";
 import InternshipForm from "@/components/internship-form";
+import JoinUsContent from "@/components/join-us-content";
 
 export const metadata: Metadata = {
   title: "Internship",
@@ -58,17 +59,7 @@ export default function Internship() {
       {/* join us*/}
       <section className="w-full bg-white flex justify-center">
         <div className="w-full flex flex-col gap-16 max-w-screen-xl px-5 md:px-10 py-10 my-16 mb-24">
-          <div className=" w-full max-w-screen-md flex flex-col gap-4">
-            <h3 className=" text-3xl md:text-5xl font-bold text-primary-500 leading-snug">
-              <span className=" font-normal leading-snug">
-                Join our Mind-blowing team,
-              </span>
-              <br />
-              <span className="leading-snug">
-                building digitally-native products for startups and traditional companies
-              </span>
-            </h3>
-          </div>
+          <JoinUsContent />
           <InternshipForm />
           {/* <LinkButton url="/contact-us">Internship</LinkButton> */}
         </div>

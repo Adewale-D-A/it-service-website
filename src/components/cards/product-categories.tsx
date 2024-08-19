@@ -30,7 +30,7 @@ export default function ProductCategory({
     >
       <div className=" h-full flex flex-col gap-4 max-w-80">
         <h6 className=" text-lg font-semibold">{title}</h6>
-        <p className=" text-grey_one-500 text-sm">{description}</p>
+        <p className=" text-grey_one-500 text-sm line-clamp-3">{description}</p>
 
         {is_blog && (
           <div className=" flex gap-4 items-center my-10 md:mt-16">

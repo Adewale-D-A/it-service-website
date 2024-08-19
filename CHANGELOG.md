@@ -1,3 +1,8 @@
+##### 19.08.2024
+
+> We are hiring form inputs (Commented out due to EMAIL.JS only allows two templates and we have already exhausted it.)
+> Blog contents UI designs and logic implementations
+
 ##### 15.08.2024
 
 > Infinite scroll logic redefinition
