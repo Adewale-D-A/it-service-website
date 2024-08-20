@@ -1,9 +1,9 @@
-import Image3DEffect from "../transitions-effects/image-3d";
+import ImageSlider from "../transitions-effects/image-slider";
 
 export default function ProductDesignTab() {
   return (
     <div className="w-full flex justify-center items-center">
-      <Image3DEffect />
+      <ImageSlider />
     </div>
   );
 }

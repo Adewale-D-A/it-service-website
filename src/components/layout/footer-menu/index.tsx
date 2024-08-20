@@ -63,7 +63,7 @@ export default function FooterMenu() {
                   id: 1,
                   icon: <LinkedIn className="w-4 h-4" />,
                   title: "LinkedIn",
-                  url: "#",
+                  url: "http://www.linkedin.com/in/mindwalks-creatives-ltd-6b432031a",
                 },
                 {
                   id: 2,
@@ -75,7 +75,7 @@ export default function FooterMenu() {
                   id: 3,
                   icon: <Instagram className="w-4 h-4" />,
                   title: "Instagram",
-                  url: "#",
+                  url: "https://www.instagram.com/mindwalkscreatives?igsh=MXEzb24xdDFpdjRwOQ==",
                 },
               ].map(({ id, icon, url, title }) => (
                 <Link

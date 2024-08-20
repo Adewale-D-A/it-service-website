@@ -1,3 +1,7 @@
+##### 20.08.2024
+
+> Internship page, Product Design tab's card animation implementation
+
 ##### 19.08.2024
 
 > We are hiring form inputs (Commented out due to EMAIL.JS only allows two templates and we have already exhausted it.)
