@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import LinkButton from "@/components/buttons/links";
 import TextChangeEffect from "@/components/transitions-effects/text-change";
 import ParticleAnimation from "@/components/particle-animation";
@@ -8,6 +9,7 @@ import InfiniteScroll from "@/components/transitions-effects/image-infinite-scro
 import Testimonials from "@/components/reviews";
 import PageDelayLoader from "@/components/loader";
 import WhyChooseUse from "@/components/why-choose-us";
+import blogContents from "@/statics/assets/blogs.json";
 
 export const metadata: Metadata = {
   title: "Home",
@@ -307,17 +309,17 @@ export default function Home() {
                   {
                     id: 1,
                     title: "products",
-                    number: 800,
+                    number: 50,
                   },
                   {
                     id: 2,
                     title: "hires",
-                    number: 50,
+                    number: 25,
                   },
                   {
                     id: 3,
                     title: "technologies",
-                    number: 80,
+                    number: 15,
                   },
                 ].map(({ id, title, number }) => (
                   <div
@@ -346,88 +348,36 @@ export default function Home() {
         </section>
 
         {/* our blog */}
-        {/* <section className="w-full bg-white flex justify-center">
+        <section className="w-full bg-white flex justify-center">
           <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10">
             <div className=" w-full flex flex-col gap-4">
-              <h3 className=" text-4xl font-semibold">Our Blog</h3>
+              <Link href={"/blogs"} className=" text-4xl font-semibold">
+                Our Blog
+              </Link>
               <p className=" text-grey_one-500">
-                Figma ipsum component variant main layer. Arrow scale align
-                italic community font horizontal clip image underline. Move
-                object prototype arrange
+                State of the art blog contents
               </p>
             </div>
             <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 my-10">
-              {[
-                {
-                  id: 1,
-                  title:
-                    "Figma ipsum component variant main layer. Duplicate export rectangle outline select Fintech",
-                  description:
-                    "font line. Selection blur hand fill vector. Arrange layout strikethrough line line plugin vertical variant boolean. Vertical main scrolling connection font distribute library. ",
-                  url: "#",
-                  image_url: "/placeholders_3.png",
-                  bg_image: "bg-[url('/placeholders_1.png')]",
-                  bg_color: "bg-[#9747FF]",
-                  blog_category: "Web application dev",
-                  blog_read_time: 2,
-                },
-                {
-                  id: 2,
-                  title:
-                    "Figma ipsum component variant main layer. Duplicate export rectangle outline select Fintech",
-                  description:
-                    "font line. Selection blur hand fill vector. Arrange layout strikethrough line line plugin vertical variant boolean. Vertical main scrolling connection font distribute library. ",
-                  url: "#",
-                  image_url: "/placeholders_2.png",
-                  bg_image: "bg-[url('/placeholders_1.png')]",
-                  bg_color: "bg-[#9747FF]",
-                  blog_category: "Web application dev",
-                  blog_read_time: 2,
-                },
-                {
-                  id: 3,
-                  title:
-                    "Figma ipsum component variant main layer. Duplicate export rectangle outline select Fintech",
-                  description:
-                    "font line. Selection blur hand fill vector. Arrange layout strikethrough line line plugin vertical variant boolean. Vertical main scrolling connection font distribute library. ",
-                  url: "#",
-                  image_url: "/placeholders_1.png",
-                  bg_image: "bg-[url('/placeholders_1.png')]",
-                  bg_color: "bg-[#9747FF]",
-                  blog_category: "Web application dev",
-                  blog_read_time: 2,
-                },
-              ].map(
-                ({
-                  id,
-                  title,
-                  description,
-                  url,
-                  image_url,
-                  bg_image,
-                  bg_color,
-                  blog_category,
-                  blog_read_time,
-                }) => {
-                  return (
-                    <ProductCategory
-                      key={id}
-                      title={title}
-                      description={description}
-                      url={url}
-                      image_url={image_url}
-                      bg_image={bg_image}
-                      bg_color={bg_color}
-                      is_blog={true}
-                      blog_category={blog_category}
-                      blog_read_time={blog_read_time}
-                    />
-                  );
-                }
-              )}
+              {blogContents.map((item) => {
+                return (
+                  <ProductCategory
+                    key={item?.id}
+                    title={item?.title}
+                    description={item?.summary}
+                    url={`/blogs/${item?.id}`}
+                    image_url={item?.bannerImg}
+                    bg_image={item?.bannerImg}
+                    bg_color={"bg-[#9747FF]"}
+                    is_blog={true}
+                    blog_category={"climate"}
+                    blog_read_time={2}
+                  />
+                );
+              })}
             </div>
           </div>
-        </section> */}
+        </section>
       </div>
     </PageDelayLoader>
   );

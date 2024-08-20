@@ -15,7 +15,7 @@ export default function NavMenu() {
           <Logo />
 
           {/* full menu on medium screens */}
-          <div className=" hidden justify-end md:flex ">
+          <div className=" hidden justify-end md:flex">
             <div className="w-full flex items-center justify-between md:gap-8 lg:gap-14">
               <NavItems />
               <LinkButton url="/contact-us">Let&apos;s talk</LinkButton>
@@ -27,6 +27,7 @@ export default function NavMenu() {
             title="hamburger drawer"
             type="button"
             onClick={() => setIsMenuOpen(true)}
+            className="block md:hidden"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -34,7 +35,7 @@ export default function NavMenu() {
               viewBox="0 0 24 24"
               strokeWidth={2}
               stroke="currentColor"
-              className="block md:hidden w-8 h-8 text-primary-500"
+              className=" w-8 h-8 text-primary-500"
             >
               <path
                 strokeLinecap="round"
