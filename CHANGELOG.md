@@ -1,3 +1,8 @@
+##### 21.08.2024
+
+> Semantic Technology and AI image update
+> Sitemaps and SEO optimization files updates
+
 ##### 20.08.2024
 
 > Internship page, Product Design tab's card animation implementation

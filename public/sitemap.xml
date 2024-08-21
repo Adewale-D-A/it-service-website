@@ -1,11 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
-		<loc>https://mindwalks-website.vercel.app/</loc>
+		<loc>https://www.mindwalks.org/</loc>
 		<lastmod>2024-07-08T20:54:12+0000</lastmod>
 	</url>
 	<url>
-		<loc>https://farmsmarter.app/about-us</loc>
+		<loc>https://www.mindwalks.org/blogs</loc>
+		<lastmod>2024-07-08T20:54:12+0000</lastmod>
+	</url>
+	<url>
+		<loc>https://www.mindwalks.org/case-study</loc>
+		<lastmod>2024-07-08T20:54:12+0000</lastmod>
+	</url>
+	<url>
+		<loc>https://www.mindwalks.org/contact-us</loc>
+		<lastmod>2024-07-08T20:54:12+0000</lastmod>
+	</url>
+	<url>
+		<loc>https://www.mindwalks.org/internship</loc>
 		<lastmod>2024-07-08T20:54:12+0000</lastmod>
 	</url>
 </urlset>
