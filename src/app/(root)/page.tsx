@@ -348,7 +348,7 @@ export default function Home() {
         </section>
 
         {/* our blog */}
-        <section className="w-full bg-white flex justify-center">
+        {/* <section className="w-full bg-white flex justify-center">
           <div className="w-full flex flex-col gap-5 max-w-screen-xl px-5 md:px-10 py-10">
             <div className=" w-full flex flex-col gap-4">
               <Link href={"/blogs"} className=" text-4xl font-semibold">
@@ -377,7 +377,7 @@ export default function Home() {
               })}
             </div>
           </div>
-        </section>
+        </section> */}
       </div>
     </PageDelayLoader>
   );

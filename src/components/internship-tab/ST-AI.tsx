@@ -8,7 +8,7 @@ export default function STAiTab() {
         alt="Semantic Technologies and AI"
         width={1000}
         height={1000}
-        className=" h-atuo max-w-md rounded-md reflection"
+        className=" h-atuo w-full rounded-lg reflection "
       />
     </div>
   );
