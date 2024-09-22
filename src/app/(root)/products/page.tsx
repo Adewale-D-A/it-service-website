@@ -1,10 +1,10 @@
 import { Metadata } from "next";
 
-import navList from "@/statics/assets/nav-items.json";
-import Link from "next/link";
+// import navList from "@/statics/assets/nav-items.json";
+// import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Our Prodcuts",
+  title: "Our Products",
   description: "Products we’ve built and still building",
 };
 
