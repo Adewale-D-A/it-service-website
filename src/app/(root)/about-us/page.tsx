@@ -81,7 +81,7 @@ export default function AboutUs() {
             <div className="w-full flex flex-col">
               <div className=" flex gap-6 items-stretch">
                 <div className=" flex items-center flex-col">
-                  <div className=" w-10 h-10 aspect-square border-2 border-primary-500 rounded-full"></div>
+                  <div className=" min-w-10 min-h-10 aspect-square border-2 border-primary-500 rounded-full"></div>
                   <div className=" w-[2px] h-full bg-black"></div>
                 </div>
                 <p className=" pb-16">
@@ -98,7 +98,7 @@ export default function AboutUs() {
               </div>
               <div className=" flex gap-6 items-stretch">
                 <div className=" flex items-center flex-col">
-                  <div className=" w-10 h-10 aspect-square border-2 border-primary-500 rounded-full"></div>
+                  <div className=" min-w-10 min-h-10 aspect-square border-2 border-primary-500 rounded-full"></div>
                   <div className="w-[2px] h-full bg-black"></div>
                 </div>
                 <p className=" pb-16">
@@ -111,7 +111,9 @@ export default function AboutUs() {
                 </p>
               </div>
               <div className=" flex items-start gap-6">
-                <div className=" w-10 h-10 aspect-square border border-primary-500 rounded-full"></div>
+                <div className=" flex items-center flex-col">
+                  <div className=" min-w-10 min-h-10 aspect-square border-2 border-primary-500 rounded-full"></div>
+                </div>
                 <p>
                   Through dedication and expertise, we&apos;ve grown alongside
                   our clients, overcoming obstacles and celebrating milestones

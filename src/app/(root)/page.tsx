@@ -27,7 +27,7 @@ export default function Home() {
               <h2 className="">We build </h2>
               <TextChangeEffect />
               <h2>
-                wtih on demand <br />
+                with on demand <br />
                 engineering team
               </h2>
             </div>
