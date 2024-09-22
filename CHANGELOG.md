@@ -1,3 +1,7 @@
+##### 22.09.2024
+
+> Home page "wiht" spelling correction
+
 ##### 21.08.2024
 
 > Semantic Technology and AI image update
