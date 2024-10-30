@@ -1,3 +1,7 @@
+##### 30.10.2024
+
+> 7thSense content update
+
 ##### 22.09.2024
 
 > about us UI inconsistency fix

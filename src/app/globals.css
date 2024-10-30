@@ -198,6 +198,18 @@ body {
   animation: 35s slide infinite linear;
 }
 
+/* scroll bar hide */
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge add Firefox */
+.scrollbar-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none; /* Firefox */
+}
+/* scroll bar hide */
+
 /* infinite scroll animation second variant  */
 
 /* deprecated  */

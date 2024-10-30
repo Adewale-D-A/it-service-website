@@ -10,6 +10,7 @@ import Testimonials from "@/components/reviews";
 import PageDelayLoader from "@/components/loader";
 import WhyChooseUse from "@/components/why-choose-us";
 import blogContents from "@/statics/assets/blogs.json";
+import SeventhSenseContent from "@/components/7thsense-content";
 
 export const metadata: Metadata = {
   title: "Home",
@@ -157,6 +158,8 @@ export default function Home() {
                 reliability and scalability
               </p>
             </div>
+            {/* 7th sense */}
+            <SeventhSenseContent />
             <div className="w-full flex flex-col items-center gap-5 my-16">
               <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-5">
                 {[
