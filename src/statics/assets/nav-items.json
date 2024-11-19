@@ -134,7 +134,7 @@
           },
           {
             "id": "2",
-            "name": "Semantic techbology & AI",
+            "name": "Semantic technology & AI",
             "url": "/case-study",
             "description": ""
           },
@@ -157,7 +157,6 @@
   {
     "title": "Case Study",
     "isMobile": true,
-
     "url": "/case-study",
     "subMenu": false,
     "subMenuContent": []

@@ -1,3 +1,8 @@
+##### 19.11.2024
+
+> Nav items text correction
+> Tailwind height calc function
+
 ##### 22.09.2024
 
 > about us UI inconsistency fix

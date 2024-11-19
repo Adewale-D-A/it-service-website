@@ -109,7 +109,7 @@ export default function NavItems() {
                 <div className="mt-20 flex justify-center items-stretch rounded-lg shadow-md z-10 w-[100vw]">
                   <div
                     style={{ width: offset?.left }}
-                    className=" w-full top-dropdown-height backgrop-bg-filter border-t border-gray-400"
+                    className=" w-full h-[calc(100vh-80px)] backgrop-bg-filter border-gray-400"
                     onMouseEnter={() => setOpenMenu(false)}
                   ></div>
                   <div
