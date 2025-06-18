@@ -1,3 +1,7 @@
+##### 18.06.2025
+
+> Update: Anonymize Care project portfolio addition
+
 ##### 19.11.2024
 
 > Nav items text correction

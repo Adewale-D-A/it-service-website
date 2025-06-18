@@ -89,11 +89,20 @@ export default function AboutUs() {
                 {
                   id: 6,
                   logo: "/99apartments.svg",
-                  name: "99Apartment",
+                  name: "AnonymizeCare",
                   description:
                     "At 99Apartment, we believe that finding the perfect place to call home is the foundation of a fulfilling life. We are dedicated to providing a seamless and delightful apartment rental experience, connecting you with extraordinary spaces that elevate your lifestyle. With our extensive selection of premium apartments and personalized service, we are here to help you find your ideal sanctuary.",
                   image: "/99apt_web.png",
                   background: "bg-custom-morgen-gradient",
+                },
+                {
+                  id: 7,
+                  logo: "/anonymize_care.png",
+                  name: "99Apartment",
+                  description:
+                    "AnonymizeCare connects you to certified medical professionals—without ever revealing your identity. No names. No faces. Just care. Register in seconds, choose a nickname, and start receiving real medical advice and prescriptions from licensed consultants. Completely private. 100% secure.",
+                  image: "/anon-care-homepage.png",
+                  background: "bg-custom-anoncare-gradient",
                 },
               ].map(({ id, logo, name, description, image, background }) => (
                 <div

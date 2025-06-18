@@ -28,6 +28,8 @@ const config: Config = {
           "linear-gradient(360deg, #E6E6EF 0%, #EDEDEE 42%, #D4CCCC 100%)",
         "custom-morgen-gradient":
           "linear-gradient(359.61deg, #E6E6EF -16.27%, #E9EBF8 54.16%, rgba(101, 176, 232, 0.54) 96.88%)",
+        "custom-anoncare-gradient":
+          "linear-gradient(359.61deg, #cad1d7 -16.27%, #bfd7b9 54.16%, rgba(101, 176, 232, 0.54) 96.88%)",
       },
       colors: {
         primary: {
