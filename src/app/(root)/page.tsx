@@ -1,6 +1,5 @@
 import { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import LinkButton from "@/components/buttons/links";
 import TextChangeEffect from "@/components/transitions-effects/text-change";
 import ParticleAnimation from "@/components/particle-animation";
@@ -9,7 +8,7 @@ import InfiniteScroll from "@/components/transitions-effects/image-infinite-scro
 import Testimonials from "@/components/reviews";
 import PageDelayLoader from "@/components/loader";
 import WhyChooseUse from "@/components/why-choose-us";
-import blogContents from "@/statics/assets/blogs.json";
+// import blogContents from "@/statics/assets/blogs.json";
 
 export const metadata: Metadata = {
   title: "Home",

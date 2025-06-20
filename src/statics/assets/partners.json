@@ -65,21 +65,6 @@
     "name": "UBA"
   },
   {
-    "id": 15,
-    "logo": "/mia.svg",
-    "name": "MIA"
-  },
-  {
-    "id": 16,
-    "logo": "/trybz.svg",
-    "name": "Trybz"
-  },
-  {
-    "id": 17,
-    "logo": "/fireside_2.png",
-    "name": "Fireside"
-  },
-  {
     "id": 13,
     "logo": "/get-shisha-lounge.svg",
     "name": "Get Shisha Lounge"
@@ -93,5 +78,25 @@
     "id": 19,
     "logo": "/99keys.svg",
     "name": "99Keys"
+  },
+  {
+    "id": 20,
+    "logo": "/anonymize_care.png",
+    "name": "AnonymizeCare"
+  },
+  {
+    "id": 15,
+    "logo": "/mia.svg",
+    "name": "MIA"
+  },
+  {
+    "id": 16,
+    "logo": "/trybz.svg",
+    "name": "Trybz"
+  },
+  {
+    "id": 17,
+    "logo": "/fireside_2.png",
+    "name": "Fireside"
   }
 ]

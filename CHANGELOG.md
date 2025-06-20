@@ -1,3 +1,7 @@
+##### 20.06.2025
+
+> Update: Infinte logo scroll anonymizecare addition
+
 ##### 18.06.2025
 
 > Update: Anonymize Care project portfolio addition

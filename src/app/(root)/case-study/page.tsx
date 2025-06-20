@@ -104,13 +104,22 @@ export default function AboutUs() {
                   image: "/anon-care-homepage.png",
                   background: "bg-custom-anoncare-gradient",
                 },
+                {
+                  id: 8,
+                  logo: "/fireside.svg",
+                  name: "fireside",
+                  description:
+                    "Fireside is aimed to create a supportive environment where users can gain valuable insights, develop their skills and achieve their career objectives through guided mentorship. Fireside is ready to elevate learning experiences and educational outcomes through scalable, interactive, and engaging platforms. They support personalized learning journeys and student engagement, streamlining mentorship programs and fostering collaboration",
+                  image: "/MentorsWeb.png",
+                  background: "bg-custom-fireside-gradient",
+                },
               ].map(({ id, logo, name, description, image, background }) => (
                 <div
                   key={id}
                   className={`w-full rounded-lg flex flex-col gap-10 items-stretch`}
                 >
                   <div
-                    className={`w-full ${background} h-[600px] rounded-lg flex flex-col gap-5 text-grey_one-600 font-semibold`}
+                    className={`w-full ${background} h-[600px] rounded-lg flex flex-col justify-between gap-5 text-grey_one-600 font-semibold`}
                   >
                     <div className=" w-full p-10 flex flex-col gap-5 items-start">
                       <Image
@@ -135,7 +144,7 @@ export default function AboutUs() {
                 </div>
               ))}
             </div>
-            <div className="w-full grid grid-cols-1 gap-5">
+            {/* <div className="w-full grid grid-cols-1 gap-5">
               {[
                 {
                   id: 1,
@@ -176,7 +185,7 @@ export default function AboutUs() {
                   <p className=" font-normal px-5">{description}</p>
                 </div>
               ))}
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
