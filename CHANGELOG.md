@@ -1,3 +1,7 @@
+##### 24.07.2025
+
+> Update: Abayomi's profile removal
+
 ##### 20.06.2025
 
 > Update: Infinte logo scroll anonymizecare addition
