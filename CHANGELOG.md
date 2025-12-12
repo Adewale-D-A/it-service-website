@@ -1,3 +1,7 @@
+##### 12.12.2025
+
+> Fix: Next's (CVE-2025-55183) security vulnearibility fix
+
 ##### 24.07.2025
 
 > Update: Abayomi's profile removal
